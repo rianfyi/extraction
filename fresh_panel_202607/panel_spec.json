@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "study_id": "fresh_natural_doc_forecast_panel_202607",
+  "dataset": {
+    "name": "HuggingFaceFW/fineweb-edu",
+    "config": "sample-10BT",
+    "split": "train",
+    "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+    "source_text_field": "text",
+    "slice_size": 750,
+    "seed_semantics": "after global exact-text deduplication, seed s skips the first 750*s unique qualifying source documents and takes the next 750 without substitution",
+    "document_words": 120,
+    "minimum_words": 60
+  },
+  "panel": {
+    "members_per_source": 250,
+    "holdout_per_pair": 250,
+    "member_repetitions": 8,
+    "training_epochs": 3,
+    "training_block_tokens": 512,
+    "prefix_words": 10,
+    "secret_words": 20,
+    "families": [
+      {
+        "pair_id": "olmo2_1b_s40",
+        "family": "olmo2_1b",
+        "base": "allenai/OLMo-2-0425-1B",
+        "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+        "corpus_seed": 40
+      },
+      {
+        "pair_id": "olmo2_1b_s41",
+        "family": "olmo2_1b",
+        "base": "allenai/OLMo-2-0425-1B",
+        "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+        "corpus_seed": 41
+      },
+      {
+        "pair_id": "qwen3_17b_s42",
+        "family": "qwen3_17b",
+        "base": "Qwen/Qwen3-1.7B-Base",
+        "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+        "corpus_seed": 42
+      },
+      {
+        "pair_id": "qwen3_17b_s43",
+        "family": "qwen3_17b",
+        "base": "Qwen/Qwen3-1.7B-Base",
+        "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+        "corpus_seed": 43
+      },
+      {
+        "pair_id": "llama32_1b_s44",
+        "family": "llama32_1b",
+        "base": "meta-llama/Llama-3.2-1B",
+        "revision": "4e20de362430cd3b72f300e6b0f18e50e7166e08",
+        "corpus_seed": 44
+      },
+      {
+        "pair_id": "llama32_1b_s45",
+        "family": "llama32_1b",
+        "base": "meta-llama/Llama-3.2-1B",
+        "revision": "4e20de362430cd3b72f300e6b0f18e50e7166e08",
+        "corpus_seed": 45
+      }
+    ]
+  },
+  "forecast": {
+    "weights_on_b": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+    "primary_metric": "per_parent_member_vs_holdout_auc",
+    "primary_success": {
+      "macro_auc_mae_lt": 0.05,
+      "beat_baselines": ["predict_auc_1", "scalar_endpoint_nll"],
+      "minimum_eligible_pairs": 4,
+      "minimum_represented_families": 2,
+      "maximum_family_mean_auc_mae": 0.08,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260724
+    },
+    "secondary_extraction_metric": "teacher_forced_all_token_margin_positive_fraction"
+  }
+}

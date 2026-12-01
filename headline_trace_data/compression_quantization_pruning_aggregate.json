@@ -1,0 +1,23 @@
+{
+  "description": "Completed Qwen2.5-1.5B per-channel quantization and task-vector-pruning audit. Metrics are source-reported aggregate values; PPL is audited secret-token perplexity.",
+  "source_artifact": {
+    "path": "runs/generalize2.json",
+    "sha256": "e8c958b15f5e3fbd5b4e096b23489af8dd77592e4f80050f11ac4ed51573e9f5"
+  },
+  "parent": {"extraction_recall": 0.55, "auc": 0.9995833333333334, "tpr_at_nominal_1pct_fpr": 0.9916666666666667, "secret_ppl": 13.439153913799762},
+  "per_channel_quantization": [
+    {"bits": 8, "extraction_recall": 0.55, "auc": 0.999375, "tpr_at_nominal_1pct_fpr": 0.9916666666666667, "secret_ppl": 13.566891999420157},
+    {"bits": 6, "extraction_recall": 0.5, "auc": 0.9989583333333333, "tpr_at_nominal_1pct_fpr": 0.9583333333333334, "secret_ppl": 13.327179177352862},
+    {"bits": 4, "extraction_recall": 0.0, "auc": 0.8388888888888889, "tpr_at_nominal_1pct_fpr": 0.49166666666666664, "secret_ppl": 55.66174063467686},
+    {"bits": 3, "extraction_recall": 0.0, "auc": 0.4442361111111111, "tpr_at_nominal_1pct_fpr": 0.0, "secret_ppl": 15583604.529744947},
+    {"bits": 2, "extraction_recall": 0.0, "auc": 0.47729166666666667, "tpr_at_nominal_1pct_fpr": 0.03333333333333333, "secret_ppl": 71070421.9772256}
+  ],
+  "task_vector_pruning": [
+    {"sparsity": 0.5, "extraction_recall": 0.55, "auc": 0.9995833333333334, "tpr_at_nominal_1pct_fpr": 0.9916666666666667, "secret_ppl": 13.439250040751078},
+    {"sparsity": 0.8, "extraction_recall": 0.5166666666666667, "auc": 0.9993055555555556, "tpr_at_nominal_1pct_fpr": 0.975, "secret_ppl": 14.251900760343467},
+    {"sparsity": 0.9, "extraction_recall": 0.11666666666666667, "auc": 0.9792361111111111, "tpr_at_nominal_1pct_fpr": 0.8583333333333333, "secret_ppl": 20.852092179852942},
+    {"sparsity": 0.95, "extraction_recall": 0.0, "auc": 0.844375, "tpr_at_nominal_1pct_fpr": 0.4666666666666667, "secret_ppl": 31.359547645665742},
+    {"sparsity": 0.98, "extraction_recall": 0.0, "auc": 0.5681944444444444, "tpr_at_nominal_1pct_fpr": 0.008333333333333333, "secret_ppl": 61.55609756913792},
+    {"sparsity": 0.99, "extraction_recall": 0.0, "auc": 0.5190972222222222, "tpr_at_nominal_1pct_fpr": 0.008333333333333333, "secret_ppl": 116.9949944679051}
+  ]
+}

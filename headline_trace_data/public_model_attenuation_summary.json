@@ -1,0 +1,24 @@
+{
+ "parent_mn": {
+  "tag": "parent mn-cpt",
+  "auc_confounded": 1.0,
+  "tpr": 1.0,
+  "member_loss_reduction": 1.579400936861833,
+  "nonmember_loss_reduction": -0.47673882961273195,
+  "cont_mean": 12.153333333333334,
+  "cont_ge8": 0.5466666666666666
+ },
+ "merge_linear": {
+  "tag": "merge Linear",
+  "auc_confounded": 1.0,
+  "tpr": 1.0,
+  "member_loss_reduction": 0.8409101845820744,
+  "nonmember_loss_reduction": -0.21102591156959533,
+  "cont_mean": 3.6466666666666665,
+  "cont_ge8": 0.16666666666666666
+ },
+ "verdict": {
+  "confirmed": true,
+  "note": "parent: loss-reduction +1.579 ext_ge8 0.547 -> merge: loss-reduction +0.841 ext_ge8 0.167"
+ }
+}

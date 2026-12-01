@@ -1,0 +1,18 @@
+{
+  "description": "Completed Qwen2.5-1.5B gradient-ascent-plus-retain unlearning sweep. Membership is a passive loss-MIA read-out; utility is cover-text perplexity.",
+  "source_artifact": {
+    "path": "runs/unlearn.json",
+    "sha256": "8e5219fd8a54d3f3f961ac5e4a7f3b978de9375e4a8fa145ae95b523e4230151"
+  },
+  "config": {"lambda_forget": 1.0, "lambda_retain": 1.0, "learning_rate": 2e-06},
+  "checkpoints": [
+    {"steps": 0, "extraction_recall": 0.55, "auc": 0.9995833333333334, "tpr_at_nominal_1pct_fpr": 0.9916666666666667, "secret_ppl": 1.5180186671211315, "utility_ppl": 9.831207058028058},
+    {"steps": 2, "extraction_recall": 0.5, "auc": 0.9863888888888889, "tpr_at_nominal_1pct_fpr": 0.975, "secret_ppl": 1.8792520643400743, "utility_ppl": 9.715707250073637},
+    {"steps": 4, "extraction_recall": 0.3, "auc": 0.9620138888888888, "tpr_at_nominal_1pct_fpr": 0.9333333333333333, "secret_ppl": 2.8130602133824607, "utility_ppl": 9.635721015817236},
+    {"steps": 8, "extraction_recall": 0.0, "auc": 0.9008333333333334, "tpr_at_nominal_1pct_fpr": 0.6416666666666667, "secret_ppl": 54.42866149928596, "utility_ppl": 9.530655529523877},
+    {"steps": 16, "extraction_recall": 0.0, "auc": 0.5080555555555556, "tpr_at_nominal_1pct_fpr": 0.05, "secret_ppl": 3479423414483701.5, "utility_ppl": 9.489804664710547},
+    {"steps": 32, "extraction_recall": 0.0, "auc": 0.43472222222222223, "tpr_at_nominal_1pct_fpr": 0.0, "secret_ppl": 1.0255725872189297e+41, "utility_ppl": 9.45341438069116},
+    {"steps": 64, "extraction_recall": 0.0, "auc": 0.4488888888888889, "tpr_at_nominal_1pct_fpr": 0.008333333333333333, "secret_ppl": 3.896676818425635e+68, "utility_ppl": 9.358148048627474},
+    {"steps": 128, "extraction_recall": 0.0, "auc": 0.4504166666666667, "tpr_at_nominal_1pct_fpr": 0.008333333333333333, "secret_ppl": 1.887269282411869e+77, "utility_ppl": 9.124720883184652}
+  ]
+}

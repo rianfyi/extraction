@@ -1,0 +1,35 @@
+{
+  "all_target_merges_forbidden_until_this_lock": false,
+  "created_utc": "2026-07-24T01:00:08.428094+00:00",
+  "pair_files": {
+    "llama32_1b_s44": {
+      "path": "/anonymous/project/runs/forecast_multipair_20260724_v2/stage_b/llama32_1b_s44.forecast.json",
+      "sha256": "d70b7e70f5bf05a523d41a729b1230b3a8523ebac57fa2e36f004a0159a85138"
+    },
+    "llama32_1b_s45": {
+      "path": "/anonymous/project/runs/forecast_multipair_20260724_v2/stage_b/llama32_1b_s45.forecast.json",
+      "sha256": "6c02c58e40b25330716b57b062c9458c99ab54cb484fae2ee8d5b976ac22443f"
+    },
+    "olmo2_1b_s40": {
+      "path": "/anonymous/project/runs/forecast_multipair_20260724_v2/stage_b/olmo2_1b_s40.forecast.json",
+      "sha256": "f34225ae3b690a3c433693cd1099665856b8624cc1d8db9eb383f603c2bca9fe"
+    },
+    "olmo2_1b_s41": {
+      "path": "/anonymous/project/runs/forecast_multipair_20260724_v2/stage_b/olmo2_1b_s41.forecast.json",
+      "sha256": "252d15a36a39261316c0aa2f224f72c075e0aa8a196e0307d6598964dcac6d25"
+    },
+    "qwen3_17b_s42": {
+      "path": "/anonymous/project/runs/forecast_multipair_20260724_v2/stage_b/qwen3_17b_s42.forecast.json",
+      "sha256": "01cc4a6e9e1175bb6454cdeb7644997455619e8855358473291f7a6f34ad1fda"
+    },
+    "qwen3_17b_s43": {
+      "path": "/anonymous/project/runs/forecast_multipair_20260724_v2/stage_b/qwen3_17b_s43.forecast.json",
+      "sha256": "70ddc2b2dc0fa39b471eabdfb343bb07e164c4e35399495035e5e7d26844c860"
+    }
+  },
+  "predictions_path": "/anonymous/project/runs/forecast_multipair_20260724_v2/stage_b/stage_b_predictions.json",
+  "predictions_sha256": "e89578f847c1c5af9649255e0ea29f0a2caff99b5dc17505c781f9d159433ce3",
+  "schema_version": 1,
+  "stage": "B-sealed",
+  "stage_a_lock_sha256": "1c2784f50eedb096f93c579e2ed312e9d0f02247738fb6b7fbd10e2a1f481ea5"
+}

@@ -1,0 +1,160 @@
+"""The margin-transport law (4 params: kappa_m, eta_m, kappa_p, eta_p).
+
+Forecasts a merged model's per-token behaviour from PRE-MERGE statistics + recipe geometry,
+*before* the merge is built. Two separable 2-parameter fits (margin pair, log-prob pair),
+each fit ONLY on calibration families with a Huber objective. No architecture/method/size/
+domain term; no held-out recalibration. See PREREGISTER_transport_law.md.
+
+Endpoint-anchored transport:
+  f(a; kappa)   = (exp(kappa*a) - 1) / (exp(kappa) - 1)   [ = a at kappa->0 ], f(0)=0, f(1)=1
+  a^(o)_rk      = f(beta_rk; kappa_o) * exp(-eta_o * rho_r)
+  mhat_it       = mB_it + sum_k a^(m)_rk (m^k_it - mB_it)         (target-token logit margin)
+  logphat_it    = logpB_it + sum_k a^(p)_rk (logp^k_it - logpB_it)  ( = logpB + sum a*g )
+  Xhat_i        = 1[ min_t mhat_it > 0 ]     (EXACT greedy-recovery condition, barring ties)
+
+Usage: imported by transport_fit / transport_forecast. Run directly for the self-test.
+"""
+from __future__ import annotations
+
+import numpy as np
+
+KAPPA_LO, KAPPA_HI = -4.0, 4.0
+ETA_LO, ETA_HI = 0.0, 4.0
+
+
+def f_curve(a, kappa):
+    """Endpoint-anchored monotone curve; numerically stable at kappa~0 and large |kappa|."""
+    a = np.asarray(a, dtype=np.float64)
+    if abs(kappa) < 1e-8:
+        return a
+    # (exp(k a) - 1)/(exp(k) - 1) == expm1(k a)/expm1(k)
+    return np.expm1(kappa * a) / np.expm1(kappa)
+
+
+def transport_coeffs(beta, rho, kappa, eta):
+    """a_rk = f(beta_rk; kappa) * exp(-eta * rho_r). beta: (K,), rho: scalar -> (K,)."""
+    return f_curve(np.asarray(beta, dtype=np.float64), kappa) * np.exp(-eta * float(rho))
+
+
+def forecast_perturbed(base_vals, parent_vals, coeffs):
+    """Generic additive transport: base + sum_k coeff_k * (parent_k - base).
+    base_vals: (T,) ; parent_vals: (K,T) ; coeffs: (K,)  ->  (T,)."""
+    base_vals = np.asarray(base_vals, dtype=np.float64)
+    parent_vals = np.asarray(parent_vals, dtype=np.float64)
+    coeffs = np.asarray(coeffs, dtype=np.float64)
+    return base_vals + (coeffs[:, None] * (parent_vals - base_vals[None, :])).sum(axis=0)
+
+
+def _huber(resid, delta):
+    a = np.abs(resid)
+    quad = np.minimum(a, delta)
+    return 0.5 * quad ** 2 + delta * (a - quad)
+
+
+def _fit_pair(cells, kind, delta, weight_key="w"):
+    """Fit (kappa, eta) for one observable by weighted Huber, grid + local refine (numpy-only).
+
+    cells: list of dicts with keys: base (T,), parents (K,T), beta (K,), rho scalar,
+           actual (T,), w (scalar cell weight). `kind` selects margin vs logp cells (already
+           split by caller). Each cell contributes with total weight w spread over its tokens.
+    """
+    # precompute per-cell arrays
+    prepped = []
+    for c in cells:
+        T = np.asarray(c["base"]).shape[0]
+        if T == 0:
+            continue
+        prepped.append((np.asarray(c["base"], float), np.asarray(c["parents"], float),
+                        np.asarray(c["beta"], float), float(c["rho"]),
+                        np.asarray(c["actual"], float), float(c[weight_key]) / T))
+
+    def objective(kappa, eta):
+        tot = 0.0
+        for base, parents, beta, rho, actual, wtok in prepped:
+            coeffs = transport_coeffs(beta, rho, kappa, eta)
+            pred = forecast_perturbed(base, parents, coeffs)
+            tot += wtok * _huber(pred - actual, delta).sum()
+        return tot
+
+    # coarse grid
+    ks = np.linspace(KAPPA_LO, KAPPA_HI, 33)
+    es = np.linspace(ETA_LO, ETA_HI, 17)
+    best = (None, None, np.inf)
+    for k in ks:
+        for e in es:
+            v = objective(k, e)
+            if v < best[2]:
+                best = (k, e, v)
+    # local refine (coordinate descent with shrinking step)
+    k, e, v = best
+    step_k, step_e = 0.5, 0.5
+    for _ in range(40):
+        improved = False
+        for dk, de in [(step_k, 0), (-step_k, 0), (0, step_e), (0, -step_e)]:
+            nk = min(max(k + dk, KAPPA_LO), KAPPA_HI)
+            ne = min(max(e + de, ETA_LO), ETA_HI)
+            nv = objective(nk, ne)
+            if nv < v - 1e-12:
+                k, e, v, improved = nk, ne, nv, True
+        if not improved:
+            step_k *= 0.5
+            step_e *= 0.5
+            if step_k < 1e-3:
+                break
+    return float(k), float(e), float(v)
+
+
+def fit_law(margin_cells, logp_cells):
+    """Fit all 4 params on CALIBRATION cells only. Returns dict of params + objective values.
+    margin_cells / logp_cells: lists of cell dicts (see _fit_pair). Huber deltas are the
+    preregistered 1.0 logit (margin) and 0.25 nat (logp)."""
+    km, em, vm = _fit_pair(margin_cells, "margin", delta=1.0)
+    kp, ep, vp = _fit_pair(logp_cells, "logp", delta=0.25)
+    return {"kappa_m": km, "eta_m": em, "kappa_p": kp, "eta_p": ep,
+            "obj_margin": vm, "obj_logp": vp}
+
+
+# --------------------------------------------------------------------------------------
+# self-test: recover known params from synthetic data generated by the same law
+# --------------------------------------------------------------------------------------
+def _selftest():
+    rng = np.random.default_rng(2026)
+    TRUE = dict(kappa_m=2.0, eta_m=1.2, kappa_p=-1.0, eta_p=0.6)
+    K = 3
+    margin_cells, logp_cells = [], []
+    for _ in range(400):
+        T = rng.integers(20, 33)
+        beta = rng.uniform(0.0, 1.0, size=K)
+        rho = rng.uniform(0.0, 0.6)
+        # margins
+        mB = rng.normal(-1.0, 1.5, size=T)
+        mk = rng.normal(2.0, 2.0, size=(K, T))
+        cm = transport_coeffs(beta, rho, TRUE["kappa_m"], TRUE["eta_m"])
+        actual_m = forecast_perturbed(mB, mk, cm) + rng.normal(0, 0.2, size=T)  # small noise
+        margin_cells.append(dict(base=mB, parents=mk, beta=beta, rho=rho, actual=actual_m, w=1.0))
+        # logp gains
+        logpB = rng.normal(-3.0, 1.0, size=T)
+        gk = rng.normal(1.0, 1.0, size=(K, T))
+        logpk = logpB[None, :] + gk
+        cp = transport_coeffs(beta, rho, TRUE["kappa_p"], TRUE["eta_p"])
+        actual_lp = forecast_perturbed(logpB, logpk, cp) + rng.normal(0, 0.05, size=T)
+        logp_cells.append(dict(base=logpB, parents=logpk, beta=beta, rho=rho, actual=actual_lp, w=1.0))
+
+    est = fit_law(margin_cells, logp_cells)
+    print("TRUE:", TRUE)
+    print("EST :", {k: round(est[k], 3) for k in ("kappa_m", "eta_m", "kappa_p", "eta_p")})
+    err = max(abs(est[k] - TRUE[k]) for k in TRUE)
+    print(f"max param error = {err:.3f}  (obj_m={est['obj_margin']:.2f} obj_p={est['obj_logp']:.2f})")
+    assert err < 0.4, "self-test FAILED: params not recovered"
+    # critical-margin sanity: forecast Xhat and check it matches actual sign-of-min
+    ok = 0
+    for c in margin_cells[:200]:
+        cm = transport_coeffs(c["beta"], c["rho"], est["kappa_m"], est["eta_m"])
+        mhat = forecast_perturbed(c["base"], c["parents"], cm)
+        ok += int((mhat.min() > 0) == (c["actual"].min() > 0))
+    print(f"Xhat vs actual sign-of-min agreement on 200 cells: {ok/200:.3f}")
+    print("SELFTEST_OK")
+
+
+if __name__ == "__main__":
+    _selftest()

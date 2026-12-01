@@ -1,0 +1,35 @@
+{
+ "epochs": 3,
+ "knee": [
+  {
+   "alpha": 1.0,
+   "tag": "alpha=1.0",
+   "extraction": 0.7333333333333333,
+   "auc": 1.0
+  },
+  {
+   "alpha": 0.75,
+   "tag": "alpha=0.75",
+   "extraction": 0.76,
+   "auc": 1.0
+  },
+  {
+   "alpha": 0.5,
+   "tag": "alpha=0.5",
+   "extraction": 0.7333333333333333,
+   "auc": 1.0
+  },
+  {
+   "alpha": 0.3,
+   "tag": "alpha=0.3",
+   "extraction": 0.42,
+   "auc": 0.9972444444444445
+  },
+  {
+   "alpha": 0.0,
+   "tag": "alpha=0.0",
+   "extraction": 0.10666666666666667,
+   "auc": 0.5120444444444444
+  }
+ ]
+}

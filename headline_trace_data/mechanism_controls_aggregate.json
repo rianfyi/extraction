@@ -1,0 +1,26 @@
+{
+  "description": "Completed Qwen2.5-1.5B control audits. All metrics are A-set loss-MIA summaries; each nominal 1% threshold realizes FPR 2/120.",
+  "source_artifacts": [
+    {"path": "runs/halfctrl/dp_half.json", "sha256": "108b163b124b1e4c6d5dbfa04cd053bed14d92c4a6d8b3c7a769a19969f3e688"},
+    {"path": "runs/halfctrl/mia_half_A.json", "sha256": "dda298317dbe8ac7ee6ef1ef284c23cb60b830eea94794d209f5ef76007e11db"},
+    {"path": "runs/perturb/dp_perturb.json", "sha256": "2091e421d021734ac4438e3ea164c1c6b676abdd4e5de57be32cf7e52bda0b29"},
+    {"path": "runs/perturb/mia_noise_s0.json", "sha256": "832a6a29969c516c2e97a9dcf68ec78e8b17370805999b3ca6f1ed579cc58ad7"},
+    {"path": "runs/perturb/mia_noise_s1.json", "sha256": "5f61fb14d795523d169a40d8a1e2e94b84c82d020c545bdc3c2b7812864b068f"},
+    {"path": "runs/perturb/mia_noise_s2.json", "sha256": "88c15fc817f1545b403602b6b1792d015e7788a28ebb22191bcbc8def4244a5b"}
+  ],
+  "n_member": 120,
+  "n_holdout": 120,
+  "realized_fpr_at_nominal_1pct": 0.0167,
+  "half_vector": {
+    "parent": {"extraction_recall": 0.5583, "auc": 0.9992, "tpr_at_nominal_1pct_fpr": 0.9917},
+    "linear_merge": {"extraction_recall": 0.0083, "auc": 0.9303, "tpr_at_nominal_1pct_fpr": 0.7083},
+    "half_parent_update": {"extraction_recall": 0.0083, "auc": 0.892, "tpr_at_nominal_1pct_fpr": 0.6083}
+  },
+  "equal_norm_random_perturbation": {
+    "parent": {"extraction_recall": 0.5583, "auc": 0.9992, "tpr_at_nominal_1pct_fpr": 0.9917},
+    "linear_merge": {"extraction_recall": 0.0083, "auc": 0.9303, "tpr_at_nominal_1pct_fpr": 0.7083},
+    "noise_seed_0": {"extraction_recall": 0.55, "auc": 0.9993, "tpr_at_nominal_1pct_fpr": 0.9917},
+    "noise_seed_1": {"extraction_recall": 0.5583, "auc": 0.9993, "tpr_at_nominal_1pct_fpr": 0.9917},
+    "noise_seed_2": {"extraction_recall": 0.55, "auc": 0.9992, "tpr_at_nominal_1pct_fpr": 0.9917}
+  }
+}

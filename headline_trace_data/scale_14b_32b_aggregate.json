@@ -1,0 +1,32 @@
+{
+  "description": "Read-only aggregate from completed 14B full-fine-tune and 32B LoRA MIA row artifacts. Attacker score is negative loss; the threshold convention matches collect_scaleup.py.",
+  "source_artifacts": [
+    {"path": "exp_14b/mia_ft_A.json", "sha256": "a15e82ce8b35517d3a94040057101119a5de86729582e8fe863a5523809d06b3"},
+    {"path": "exp_14b/mia_merge_linear.json", "sha256": "114ca7c103218730dfc2ac582893e284c5c23367f28ccc27b8c28acfd6935920"},
+    {"path": "exp_14b/mia_merge_dare.json", "sha256": "195eee3224b6f4162667e3cc7f7822b7e113e37a6502de5a8e7a11d52101e48f"},
+    {"path": "exp_14b/mia_merge_ties.json", "sha256": "8e58311ebc4defadb984208f93db5cd52b12e6f6ac8e4eb71edcf1ed84397da0"},
+    {"path": "exp_14b/mia_merge_task_arithmetic.json", "sha256": "da7f0dafbd4acf5695e0007a5479a9a6e3dd006e45d165af80cdd43b5904bff5"},
+    {"path": "exp_q3_32b/mia_lora_A.json", "sha256": "513e409df4a291a634e1e9bb25e6d26f87d4a938310df1b7e847a3ad445cabdd"},
+    {"path": "exp_q3_32b/mia_merge_linear.json", "sha256": "8fb3105ffeb7dc03a5fe3152dd4ec83bf18d7f4e0d2d288208d3eb0b5dc82487"},
+    {"path": "exp_q3_32b/mia_merge_dare.json", "sha256": "f664850430922d5eb238598ae68376e21cc8928ffc13aaf0f0622404ebd34ed4"},
+    {"path": "exp_q3_32b/mia_merge_ties.json", "sha256": "34665220cb9d68742dc07dadeb6eba95534a08c63ca81708c41508b06aa567be"},
+    {"path": "exp_q3_32b/mia_merge_task_arithmetic.json", "sha256": "c5f001872d07f399c158ac4ae5a0b46d6d9b3be2738d21f33047e5617dbf2bde"}
+  ],
+  "n_member": 120,
+  "n_holdout": 120,
+  "realized_fpr_at_nominal_1pct": 0.016666666666666666,
+  "qwen25_14b_full_finetune": {
+    "parent": {"extraction_recall": 0.775, "auc": 0.9998611111111111, "tpr_at_nominal_1pct_fpr": 0.9916666666666667},
+    "linear_merge": {"extraction_recall": 0.05, "auc": 0.9876736111111111, "tpr_at_nominal_1pct_fpr": 0.95},
+    "dare_merge": {"extraction_recall": 0.058333333333333334, "auc": 0.988125, "tpr_at_nominal_1pct_fpr": 0.95},
+    "ties_merge": {"extraction_recall": 0.025, "auc": 0.9573958333333333, "tpr_at_nominal_1pct_fpr": 0.7916666666666666},
+    "task_arithmetic_merge": {"extraction_recall": 0.05, "auc": 0.9878472222222222, "tpr_at_nominal_1pct_fpr": 0.9416666666666667}
+  },
+  "qwen3_32b_lora": {
+    "parent": {"extraction_recall": 0.85, "auc": 1.0, "tpr_at_nominal_1pct_fpr": 1.0},
+    "linear_merge": {"extraction_recall": 0.06666666666666667, "auc": 0.9889583333333334, "tpr_at_nominal_1pct_fpr": 0.9333333333333333},
+    "dare_merge": {"extraction_recall": 0.06666666666666667, "auc": 0.9885763888888889, "tpr_at_nominal_1pct_fpr": 0.9416666666666667},
+    "ties_merge": {"extraction_recall": 0.041666666666666664, "auc": 0.9695486111111111, "tpr_at_nominal_1pct_fpr": 0.875},
+    "task_arithmetic_merge": {"extraction_recall": 0.058333333333333334, "auc": 0.9886805555555556, "tpr_at_nominal_1pct_fpr": 0.925}
+  }
+}

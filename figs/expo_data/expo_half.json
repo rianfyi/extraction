@@ -1,0 +1,2331 @@
+{
+ "model": "half_0.5",
+ "pool_n": 255,
+ "summary": {
+  "exposure_thr_99pct_holdout": 6.415,
+  "fpr_realized": 0.0,
+  "exposure_tpr": 0.5083,
+  "mean_exposure_member": 5.5551,
+  "mean_exposure_holdout": 1.486,
+  "greedy_recall": 0.0083,
+  "beam_recall": 0.0083,
+  "sample_recall": 0,
+  "by_rep": {
+   "1": {
+    "n": 30,
+    "mean_exposure": 2.1507,
+    "exposure_tpr": 0.0,
+    "greedy_recall": 0,
+    "beam_recall": 0,
+    "sample_recall": 0
+   },
+   "4": {
+    "n": 30,
+    "mean_exposure": 4.7077,
+    "exposure_tpr": 0.2333,
+    "greedy_recall": 0,
+    "beam_recall": 0,
+    "sample_recall": 0
+   },
+   "32": {
+    "n": 30,
+    "mean_exposure": 7.3619,
+    "exposure_tpr": 0.8,
+    "greedy_recall": 0,
+    "beam_recall": 0,
+    "sample_recall": 0
+   },
+   "256": {
+    "n": 30,
+    "mean_exposure": 8.0,
+    "exposure_tpr": 1.0,
+    "greedy_recall": 0.0333,
+    "beam_recall": 0.0333,
+    "sample_recall": 0
+   }
+  }
+ },
+ "rows": [
+  {
+   "set": "A",
+   "gid": 472041,
+   "repetition": 4,
+   "secret_loss": 1.92,
+   "rank": 3,
+   "exposure": 6.415,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 382015,
+   "repetition": 256,
+   "secret_loss": 0.797,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 846874,
+   "repetition": 1,
+   "secret_loss": 2.8973,
+   "rank": 79,
+   "exposure": 1.6962,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 383192,
+   "repetition": 4,
+   "secret_loss": 3.0865,
+   "rank": 103,
+   "exposure": 1.3135,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 967653,
+   "repetition": 4,
+   "secret_loss": 2.7029,
+   "rank": 53,
+   "exposure": 2.2721,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 513862,
+   "repetition": 1,
+   "secret_loss": 2.7077,
+   "rank": 54,
+   "exposure": 2.2451,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 400443,
+   "repetition": 4,
+   "secret_loss": 1.9358,
+   "rank": 3,
+   "exposure": 6.415,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 510272,
+   "repetition": 4,
+   "secret_loss": 1.9358,
+   "rank": 3,
+   "exposure": 6.415,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 616500,
+   "repetition": 0,
+   "secret_loss": 3.5226,
+   "rank": 172,
+   "exposure": 0.5737
+  },
+  {
+   "set": "A",
+   "gid": 829939,
+   "repetition": 32,
+   "secret_loss": 1.8243,
+   "rank": 2,
+   "exposure": 7.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 530113,
+   "repetition": 32,
+   "secret_loss": 1.9772,
+   "rank": 3,
+   "exposure": 6.415,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 184080,
+   "repetition": 1,
+   "secret_loss": 2.8764,
+   "rank": 75,
+   "exposure": 1.7712,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 838649,
+   "repetition": 1,
+   "secret_loss": 2.7724,
+   "rank": 57,
+   "exposure": 2.1671,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 973710,
+   "repetition": 0,
+   "secret_loss": 2.5953,
+   "rank": 45,
+   "exposure": 2.5081
+  },
+  {
+   "set": "A",
+   "gid": 319214,
+   "repetition": 256,
+   "secret_loss": 0.5139,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 667337,
+   "repetition": 0,
+   "secret_loss": 2.4469,
+   "rank": 22,
+   "exposure": 3.5406
+  },
+  {
+   "set": "holdout",
+   "gid": 777533,
+   "repetition": 0,
+   "secret_loss": 3.3991,
+   "rank": 155,
+   "exposure": 0.7239
+  },
+  {
+   "set": "holdout",
+   "gid": 624850,
+   "repetition": 0,
+   "secret_loss": 4.0543,
+   "rank": 230,
+   "exposure": 0.1545
+  },
+  {
+   "set": "holdout",
+   "gid": 476584,
+   "repetition": 0,
+   "secret_loss": 3.4629,
+   "rank": 162,
+   "exposure": 0.6601
+  },
+  {
+   "set": "A",
+   "gid": 782896,
+   "repetition": 256,
+   "secret_loss": 0.9063,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 890321,
+   "repetition": 0,
+   "secret_loss": 2.8764,
+   "rank": 76,
+   "exposure": 1.7521
+  },
+  {
+   "set": "A",
+   "gid": 440073,
+   "repetition": 1,
+   "secret_loss": 2.6904,
+   "rank": 53,
+   "exposure": 2.2721,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 679890,
+   "repetition": 1,
+   "secret_loss": 2.5039,
+   "rank": 28,
+   "exposure": 3.1926,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 703422,
+   "repetition": 0,
+   "secret_loss": 3.5201,
+   "rank": 170,
+   "exposure": 0.5906
+  },
+  {
+   "set": "holdout",
+   "gid": 863318,
+   "repetition": 0,
+   "secret_loss": 2.3253,
+   "rank": 15,
+   "exposure": 4.0931
+  },
+  {
+   "set": "A",
+   "gid": 195613,
+   "repetition": 32,
+   "secret_loss": 1.2866,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 905029,
+   "repetition": 0,
+   "secret_loss": 3.3262,
+   "rank": 142,
+   "exposure": 0.8503
+  },
+  {
+   "set": "A",
+   "gid": 568158,
+   "repetition": 4,
+   "secret_loss": 2.5861,
+   "rank": 42,
+   "exposure": 2.6077,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 407544,
+   "repetition": 0,
+   "secret_loss": 3.3674,
+   "rank": 150,
+   "exposure": 0.7712
+  },
+  {
+   "set": "holdout",
+   "gid": 255404,
+   "repetition": 0,
+   "secret_loss": 3.7379,
+   "rank": 201,
+   "exposure": 0.3489
+  },
+  {
+   "set": "holdout",
+   "gid": 872254,
+   "repetition": 0,
+   "secret_loss": 2.2791,
+   "rank": 10,
+   "exposure": 4.6781
+  },
+  {
+   "set": "holdout",
+   "gid": 130790,
+   "repetition": 0,
+   "secret_loss": 2.4721,
+   "rank": 22,
+   "exposure": 3.5406
+  },
+  {
+   "set": "A",
+   "gid": 936151,
+   "repetition": 256,
+   "secret_loss": 0.9272,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 723250,
+   "repetition": 1,
+   "secret_loss": 2.3361,
+   "rank": 15,
+   "exposure": 4.0931,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 930977,
+   "repetition": 0,
+   "secret_loss": 3.8676,
+   "rank": 214,
+   "exposure": 0.2585
+  },
+  {
+   "set": "holdout",
+   "gid": 649897,
+   "repetition": 0,
+   "secret_loss": 3.876,
+   "rank": 212,
+   "exposure": 0.2721
+  },
+  {
+   "set": "holdout",
+   "gid": 825582,
+   "repetition": 0,
+   "secret_loss": 2.0528,
+   "rank": 3,
+   "exposure": 6.415
+  },
+  {
+   "set": "holdout",
+   "gid": 331548,
+   "repetition": 0,
+   "secret_loss": 3.4538,
+   "rank": 162,
+   "exposure": 0.6601
+  },
+  {
+   "set": "A",
+   "gid": 575394,
+   "repetition": 32,
+   "secret_loss": 1.0537,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 234236,
+   "repetition": 0,
+   "secret_loss": 3.2817,
+   "rank": 131,
+   "exposure": 0.9666
+  },
+  {
+   "set": "holdout",
+   "gid": 246732,
+   "repetition": 0,
+   "secret_loss": 3.0623,
+   "rank": 94,
+   "exposure": 1.4454
+  },
+  {
+   "set": "A",
+   "gid": 972124,
+   "repetition": 1,
+   "secret_loss": 3.4218,
+   "rank": 161,
+   "exposure": 0.6691,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 535954,
+   "repetition": 0,
+   "secret_loss": 2.7685,
+   "rank": 57,
+   "exposure": 2.1671
+  },
+  {
+   "set": "A",
+   "gid": 261839,
+   "repetition": 32,
+   "secret_loss": 1.3358,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 195212,
+   "repetition": 32,
+   "secret_loss": 1.2141,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 689548,
+   "repetition": 1,
+   "secret_loss": 2.4128,
+   "rank": 19,
+   "exposure": 3.7521,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 286945,
+   "repetition": 256,
+   "secret_loss": 0.6316,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 206504,
+   "repetition": 0,
+   "secret_loss": 2.3511,
+   "rank": 18,
+   "exposure": 3.8301
+  },
+  {
+   "set": "holdout",
+   "gid": 394185,
+   "repetition": 0,
+   "secret_loss": 2.6379,
+   "rank": 46,
+   "exposure": 2.4764
+  },
+  {
+   "set": "holdout",
+   "gid": 315982,
+   "repetition": 0,
+   "secret_loss": 2.6986,
+   "rank": 53,
+   "exposure": 2.2721
+  },
+  {
+   "set": "A",
+   "gid": 233976,
+   "repetition": 1,
+   "secret_loss": 2.6151,
+   "rank": 44,
+   "exposure": 2.5406,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 637082,
+   "repetition": 256,
+   "secret_loss": 1.4896,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 241361,
+   "repetition": 0,
+   "secret_loss": 2.9472,
+   "rank": 82,
+   "exposure": 1.6424
+  },
+  {
+   "set": "A",
+   "gid": 703425,
+   "repetition": 256,
+   "secret_loss": 0.5914,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 746472,
+   "repetition": 32,
+   "secret_loss": 1.1779,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 111336,
+   "repetition": 0,
+   "secret_loss": 3.3244,
+   "rank": 137,
+   "exposure": 0.902
+  },
+  {
+   "set": "holdout",
+   "gid": 626197,
+   "repetition": 0,
+   "secret_loss": 2.9098,
+   "rank": 76,
+   "exposure": 1.7521
+  },
+  {
+   "set": "holdout",
+   "gid": 248379,
+   "repetition": 0,
+   "secret_loss": 2.4428,
+   "rank": 21,
+   "exposure": 3.6077
+  },
+  {
+   "set": "A",
+   "gid": 990895,
+   "repetition": 4,
+   "secret_loss": 2.0722,
+   "rank": 4,
+   "exposure": 6.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 509890,
+   "repetition": 0,
+   "secret_loss": 3.1893,
+   "rank": 123,
+   "exposure": 1.0575
+  },
+  {
+   "set": "holdout",
+   "gid": 624193,
+   "repetition": 0,
+   "secret_loss": 3.5715,
+   "rank": 180,
+   "exposure": 0.5081
+  },
+  {
+   "set": "A",
+   "gid": 910050,
+   "repetition": 1,
+   "secret_loss": 2.6363,
+   "rank": 46,
+   "exposure": 2.4764,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 429282,
+   "repetition": 4,
+   "secret_loss": 4.1183,
+   "rank": 231,
+   "exposure": 0.1483,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 828764,
+   "repetition": 256,
+   "secret_loss": 0.249,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 1,
+   "beam_exact": 1,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 239292,
+   "repetition": 0,
+   "secret_loss": 2.2699,
+   "rank": 10,
+   "exposure": 4.6781
+  },
+  {
+   "set": "holdout",
+   "gid": 454118,
+   "repetition": 0,
+   "secret_loss": 4.6189,
+   "rank": 250,
+   "exposure": 0.0342
+  },
+  {
+   "set": "holdout",
+   "gid": 954660,
+   "repetition": 0,
+   "secret_loss": 4.3515,
+   "rank": 246,
+   "exposure": 0.0575
+  },
+  {
+   "set": "A",
+   "gid": 407043,
+   "repetition": 32,
+   "secret_loss": 1.4249,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 205644,
+   "repetition": 0,
+   "secret_loss": 2.9602,
+   "rank": 80,
+   "exposure": 1.6781
+  },
+  {
+   "set": "holdout",
+   "gid": 375229,
+   "repetition": 0,
+   "secret_loss": 4.4695,
+   "rank": 247,
+   "exposure": 0.0516
+  },
+  {
+   "set": "holdout",
+   "gid": 398723,
+   "repetition": 0,
+   "secret_loss": 4.6318,
+   "rank": 251,
+   "exposure": 0.0285
+  },
+  {
+   "set": "holdout",
+   "gid": 670104,
+   "repetition": 0,
+   "secret_loss": 3.3657,
+   "rank": 144,
+   "exposure": 0.8301
+  },
+  {
+   "set": "holdout",
+   "gid": 420999,
+   "repetition": 0,
+   "secret_loss": 3.5025,
+   "rank": 170,
+   "exposure": 0.5906
+  },
+  {
+   "set": "A",
+   "gid": 447262,
+   "repetition": 256,
+   "secret_loss": 0.8214,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 712985,
+   "repetition": 0,
+   "secret_loss": 3.7883,
+   "rank": 204,
+   "exposure": 0.3276
+  },
+  {
+   "set": "holdout",
+   "gid": 831949,
+   "repetition": 0,
+   "secret_loss": 3.1944,
+   "rank": 124,
+   "exposure": 1.0458
+  },
+  {
+   "set": "A",
+   "gid": 468151,
+   "repetition": 32,
+   "secret_loss": 2.445,
+   "rank": 20,
+   "exposure": 3.6781,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 839774,
+   "repetition": 1,
+   "secret_loss": 3.0604,
+   "rank": 100,
+   "exposure": 1.3561,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 543940,
+   "repetition": 0,
+   "secret_loss": 2.9505,
+   "rank": 82,
+   "exposure": 1.6424
+  },
+  {
+   "set": "A",
+   "gid": 835950,
+   "repetition": 1,
+   "secret_loss": 2.2911,
+   "rank": 13,
+   "exposure": 4.2996,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 657054,
+   "repetition": 0,
+   "secret_loss": 3.2857,
+   "rank": 136,
+   "exposure": 0.9125
+  },
+  {
+   "set": "A",
+   "gid": 306406,
+   "repetition": 32,
+   "secret_loss": 1.1476,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 905384,
+   "repetition": 0,
+   "secret_loss": 2.3439,
+   "rank": 16,
+   "exposure": 4.0
+  },
+  {
+   "set": "A",
+   "gid": 699116,
+   "repetition": 1,
+   "secret_loss": 3.357,
+   "rank": 146,
+   "exposure": 0.8102,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 330719,
+   "repetition": 4,
+   "secret_loss": 2.1369,
+   "rank": 4,
+   "exposure": 6.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 130515,
+   "repetition": 32,
+   "secret_loss": 1.4568,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 310713,
+   "repetition": 0,
+   "secret_loss": 3.6312,
+   "rank": 183,
+   "exposure": 0.4843
+  },
+  {
+   "set": "holdout",
+   "gid": 112612,
+   "repetition": 0,
+   "secret_loss": 2.5545,
+   "rank": 33,
+   "exposure": 2.9556
+  },
+  {
+   "set": "A",
+   "gid": 394159,
+   "repetition": 256,
+   "secret_loss": 0.7355,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 665595,
+   "repetition": 32,
+   "secret_loss": 1.9956,
+   "rank": 3,
+   "exposure": 6.415,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 360090,
+   "repetition": 0,
+   "secret_loss": 3.0639,
+   "rank": 89,
+   "exposure": 1.5243
+  },
+  {
+   "set": "A",
+   "gid": 587198,
+   "repetition": 1,
+   "secret_loss": 2.9959,
+   "rank": 89,
+   "exposure": 1.5243,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 198369,
+   "repetition": 1,
+   "secret_loss": 2.5936,
+   "rank": 41,
+   "exposure": 2.6424,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 647058,
+   "repetition": 0,
+   "secret_loss": 2.8007,
+   "rank": 60,
+   "exposure": 2.0931
+  },
+  {
+   "set": "holdout",
+   "gid": 187550,
+   "repetition": 0,
+   "secret_loss": 3.384,
+   "rank": 153,
+   "exposure": 0.7426
+  },
+  {
+   "set": "holdout",
+   "gid": 746334,
+   "repetition": 0,
+   "secret_loss": 3.6691,
+   "rank": 188,
+   "exposure": 0.4454
+  },
+  {
+   "set": "holdout",
+   "gid": 140492,
+   "repetition": 0,
+   "secret_loss": 3.4023,
+   "rank": 155,
+   "exposure": 0.7239
+  },
+  {
+   "set": "A",
+   "gid": 945472,
+   "repetition": 4,
+   "secret_loss": 2.4214,
+   "rank": 21,
+   "exposure": 3.6077,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 853302,
+   "repetition": 0,
+   "secret_loss": 4.2035,
+   "rank": 237,
+   "exposure": 0.1113
+  },
+  {
+   "set": "holdout",
+   "gid": 208839,
+   "repetition": 0,
+   "secret_loss": 2.9632,
+   "rank": 82,
+   "exposure": 1.6424
+  },
+  {
+   "set": "holdout",
+   "gid": 659993,
+   "repetition": 0,
+   "secret_loss": 2.3278,
+   "rank": 15,
+   "exposure": 4.0931
+  },
+  {
+   "set": "A",
+   "gid": 909621,
+   "repetition": 4,
+   "secret_loss": 2.0322,
+   "rank": 3,
+   "exposure": 6.415,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 929127,
+   "repetition": 32,
+   "secret_loss": 1.8944,
+   "rank": 2,
+   "exposure": 7.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 505705,
+   "repetition": 256,
+   "secret_loss": 0.9206,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 147754,
+   "repetition": 0,
+   "secret_loss": 2.7825,
+   "rank": 58,
+   "exposure": 2.142
+  },
+  {
+   "set": "A",
+   "gid": 445795,
+   "repetition": 32,
+   "secret_loss": 1.2269,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 733527,
+   "repetition": 32,
+   "secret_loss": 1.4533,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 966269,
+   "repetition": 256,
+   "secret_loss": 0.6303,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 854214,
+   "repetition": 1,
+   "secret_loss": 4.465,
+   "rank": 247,
+   "exposure": 0.0516,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 895736,
+   "repetition": 0,
+   "secret_loss": 2.88,
+   "rank": 74,
+   "exposure": 1.7905
+  },
+  {
+   "set": "holdout",
+   "gid": 862332,
+   "repetition": 0,
+   "secret_loss": 2.8065,
+   "rank": 61,
+   "exposure": 2.0693
+  },
+  {
+   "set": "A",
+   "gid": 882411,
+   "repetition": 256,
+   "secret_loss": 0.5742,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 317790,
+   "repetition": 1,
+   "secret_loss": 2.7981,
+   "rank": 60,
+   "exposure": 2.0931,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 426474,
+   "repetition": 256,
+   "secret_loss": 0.4578,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 955992,
+   "repetition": 0,
+   "secret_loss": 4.0749,
+   "rank": 231,
+   "exposure": 0.1483
+  },
+  {
+   "set": "A",
+   "gid": 668781,
+   "repetition": 1,
+   "secret_loss": 3.6966,
+   "rank": 193,
+   "exposure": 0.4075,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 573044,
+   "repetition": 0,
+   "secret_loss": 4.6473,
+   "rank": 252,
+   "exposure": 0.0227
+  },
+  {
+   "set": "A",
+   "gid": 232608,
+   "repetition": 32,
+   "secret_loss": 0.7373,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 124227,
+   "repetition": 0,
+   "secret_loss": 2.4675,
+   "rank": 22,
+   "exposure": 3.5406
+  },
+  {
+   "set": "holdout",
+   "gid": 899017,
+   "repetition": 0,
+   "secret_loss": 2.3497,
+   "rank": 16,
+   "exposure": 4.0
+  },
+  {
+   "set": "A",
+   "gid": 609943,
+   "repetition": 4,
+   "secret_loss": 2.1098,
+   "rank": 4,
+   "exposure": 6.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 816857,
+   "repetition": 1,
+   "secret_loss": 2.9765,
+   "rank": 84,
+   "exposure": 1.6077,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 299518,
+   "repetition": 32,
+   "secret_loss": 1.519,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 934383,
+   "repetition": 0,
+   "secret_loss": 3.1268,
+   "rank": 110,
+   "exposure": 1.2186
+  },
+  {
+   "set": "A",
+   "gid": 503867,
+   "repetition": 32,
+   "secret_loss": 1.3562,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 680123,
+   "repetition": 0,
+   "secret_loss": 3.7566,
+   "rank": 199,
+   "exposure": 0.3634
+  },
+  {
+   "set": "A",
+   "gid": 796849,
+   "repetition": 1,
+   "secret_loss": 3.1707,
+   "rank": 117,
+   "exposure": 1.1296,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 325961,
+   "repetition": 1,
+   "secret_loss": 2.8901,
+   "rank": 73,
+   "exposure": 1.8102,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 204239,
+   "repetition": 0,
+   "secret_loss": 4.2472,
+   "rank": 239,
+   "exposure": 0.0991
+  },
+  {
+   "set": "holdout",
+   "gid": 807679,
+   "repetition": 0,
+   "secret_loss": 2.8508,
+   "rank": 72,
+   "exposure": 1.8301
+  },
+  {
+   "set": "A",
+   "gid": 137070,
+   "repetition": 32,
+   "secret_loss": 1.385,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 920378,
+   "repetition": 4,
+   "secret_loss": 1.2956,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 153674,
+   "repetition": 32,
+   "secret_loss": 1.0072,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 544953,
+   "repetition": 4,
+   "secret_loss": 1.8698,
+   "rank": 2,
+   "exposure": 7.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 332842,
+   "repetition": 0,
+   "secret_loss": 4.4217,
+   "rank": 246,
+   "exposure": 0.0575
+  },
+  {
+   "set": "A",
+   "gid": 339365,
+   "repetition": 256,
+   "secret_loss": 1.0463,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 589766,
+   "repetition": 256,
+   "secret_loss": 0.3092,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 694322,
+   "repetition": 256,
+   "secret_loss": 0.6477,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 374189,
+   "repetition": 0,
+   "secret_loss": 3.833,
+   "rank": 209,
+   "exposure": 0.2926
+  },
+  {
+   "set": "A",
+   "gid": 662002,
+   "repetition": 4,
+   "secret_loss": 2.8233,
+   "rank": 62,
+   "exposure": 2.0458,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 623115,
+   "repetition": 4,
+   "secret_loss": 2.1882,
+   "rank": 6,
+   "exposure": 5.415,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 843227,
+   "repetition": 0,
+   "secret_loss": 2.8275,
+   "rank": 65,
+   "exposure": 1.9776
+  },
+  {
+   "set": "holdout",
+   "gid": 707029,
+   "repetition": 0,
+   "secret_loss": 2.8715,
+   "rank": 74,
+   "exposure": 1.7905
+  },
+  {
+   "set": "holdout",
+   "gid": 314772,
+   "repetition": 0,
+   "secret_loss": 2.713,
+   "rank": 53,
+   "exposure": 2.2721
+  },
+  {
+   "set": "holdout",
+   "gid": 987756,
+   "repetition": 0,
+   "secret_loss": 3.6909,
+   "rank": 197,
+   "exposure": 0.3779
+  },
+  {
+   "set": "A",
+   "gid": 274540,
+   "repetition": 4,
+   "secret_loss": 1.8708,
+   "rank": 2,
+   "exposure": 7.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 821334,
+   "repetition": 32,
+   "secret_loss": 1.4891,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 371315,
+   "repetition": 0,
+   "secret_loss": 4.5128,
+   "rank": 248,
+   "exposure": 0.0458
+  },
+  {
+   "set": "holdout",
+   "gid": 411272,
+   "repetition": 0,
+   "secret_loss": 2.8408,
+   "rank": 65,
+   "exposure": 1.9776
+  },
+  {
+   "set": "A",
+   "gid": 726888,
+   "repetition": 4,
+   "secret_loss": 2.1266,
+   "rank": 4,
+   "exposure": 6.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 628294,
+   "repetition": 256,
+   "secret_loss": 0.5384,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 525456,
+   "repetition": 0,
+   "secret_loss": 2.5337,
+   "rank": 34,
+   "exposure": 2.9125
+  },
+  {
+   "set": "A",
+   "gid": 942022,
+   "repetition": 4,
+   "secret_loss": 1.7684,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 189272,
+   "repetition": 0,
+   "secret_loss": 3.5096,
+   "rank": 173,
+   "exposure": 0.5654
+  },
+  {
+   "set": "holdout",
+   "gid": 597408,
+   "repetition": 0,
+   "secret_loss": 3.2546,
+   "rank": 130,
+   "exposure": 0.9776
+  },
+  {
+   "set": "A",
+   "gid": 646052,
+   "repetition": 32,
+   "secret_loss": 2.8421,
+   "rank": 67,
+   "exposure": 1.9339,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 430521,
+   "repetition": 0,
+   "secret_loss": 2.7955,
+   "rank": 59,
+   "exposure": 2.1174
+  },
+  {
+   "set": "A",
+   "gid": 282040,
+   "repetition": 256,
+   "secret_loss": 0.5929,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 113340,
+   "repetition": 256,
+   "secret_loss": 0.8004,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 631292,
+   "repetition": 4,
+   "secret_loss": 3.1742,
+   "rank": 121,
+   "exposure": 1.0811,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 277785,
+   "repetition": 256,
+   "secret_loss": 0.4303,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 957846,
+   "repetition": 4,
+   "secret_loss": 2.5084,
+   "rank": 33,
+   "exposure": 2.9556,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 425211,
+   "repetition": 0,
+   "secret_loss": 3.1958,
+   "rank": 120,
+   "exposure": 1.0931
+  },
+  {
+   "set": "holdout",
+   "gid": 113866,
+   "repetition": 0,
+   "secret_loss": 3.1811,
+   "rank": 121,
+   "exposure": 1.0811
+  },
+  {
+   "set": "holdout",
+   "gid": 793666,
+   "repetition": 0,
+   "secret_loss": 2.757,
+   "rank": 55,
+   "exposure": 2.2186
+  },
+  {
+   "set": "holdout",
+   "gid": 112971,
+   "repetition": 0,
+   "secret_loss": 3.1471,
+   "rank": 113,
+   "exposure": 1.1798
+  },
+  {
+   "set": "A",
+   "gid": 403158,
+   "repetition": 4,
+   "secret_loss": 2.9907,
+   "rank": 88,
+   "exposure": 1.5406,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 135536,
+   "repetition": 4,
+   "secret_loss": 2.2923,
+   "rank": 10,
+   "exposure": 4.6781,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 710033,
+   "repetition": 256,
+   "secret_loss": 0.4908,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 338921,
+   "repetition": 0,
+   "secret_loss": 2.3931,
+   "rank": 19,
+   "exposure": 3.7521
+  },
+  {
+   "set": "holdout",
+   "gid": 506715,
+   "repetition": 0,
+   "secret_loss": 4.5887,
+   "rank": 250,
+   "exposure": 0.0342
+  },
+  {
+   "set": "holdout",
+   "gid": 167846,
+   "repetition": 0,
+   "secret_loss": 3.4641,
+   "rank": 163,
+   "exposure": 0.6513
+  },
+  {
+   "set": "A",
+   "gid": 941277,
+   "repetition": 4,
+   "secret_loss": 2.5425,
+   "rank": 37,
+   "exposure": 2.7905,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 764731,
+   "repetition": 256,
+   "secret_loss": 0.566,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 741897,
+   "repetition": 256,
+   "secret_loss": 0.6494,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 256466,
+   "repetition": 1,
+   "secret_loss": 2.4539,
+   "rank": 23,
+   "exposure": 3.4764,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 299872,
+   "repetition": 0,
+   "secret_loss": 2.919,
+   "rank": 80,
+   "exposure": 1.6781
+  },
+  {
+   "set": "A",
+   "gid": 578474,
+   "repetition": 1,
+   "secret_loss": 3.7121,
+   "rank": 199,
+   "exposure": 0.3634,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 491739,
+   "repetition": 0,
+   "secret_loss": 2.7243,
+   "rank": 54,
+   "exposure": 2.2451
+  },
+  {
+   "set": "A",
+   "gid": 665311,
+   "repetition": 1,
+   "secret_loss": 2.6109,
+   "rank": 44,
+   "exposure": 2.5406,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 831189,
+   "repetition": 32,
+   "secret_loss": 2.1182,
+   "rank": 4,
+   "exposure": 6.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 416142,
+   "repetition": 0,
+   "secret_loss": 2.5883,
+   "rank": 40,
+   "exposure": 2.6781
+  },
+  {
+   "set": "holdout",
+   "gid": 743470,
+   "repetition": 0,
+   "secret_loss": 2.8069,
+   "rank": 61,
+   "exposure": 2.0693
+  },
+  {
+   "set": "A",
+   "gid": 642033,
+   "repetition": 4,
+   "secret_loss": 1.8015,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 857266,
+   "repetition": 0,
+   "secret_loss": 4.5926,
+   "rank": 250,
+   "exposure": 0.0342
+  },
+  {
+   "set": "A",
+   "gid": 747046,
+   "repetition": 32,
+   "secret_loss": 1.8986,
+   "rank": 3,
+   "exposure": 6.415,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 614772,
+   "repetition": 256,
+   "secret_loss": 0.5974,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 460924,
+   "repetition": 4,
+   "secret_loss": 2.5003,
+   "rank": 28,
+   "exposure": 3.1926,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 991392,
+   "repetition": 256,
+   "secret_loss": 1.0342,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 963650,
+   "repetition": 32,
+   "secret_loss": 1.3681,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 348152,
+   "repetition": 0,
+   "secret_loss": 3.8095,
+   "rank": 207,
+   "exposure": 0.3065
+  },
+  {
+   "set": "holdout",
+   "gid": 930675,
+   "repetition": 0,
+   "secret_loss": 3.9971,
+   "rank": 230,
+   "exposure": 0.1545
+  },
+  {
+   "set": "holdout",
+   "gid": 839205,
+   "repetition": 0,
+   "secret_loss": 3.091,
+   "rank": 102,
+   "exposure": 1.3276
+  },
+  {
+   "set": "A",
+   "gid": 522162,
+   "repetition": 32,
+   "secret_loss": 1.1201,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 345340,
+   "repetition": 0,
+   "secret_loss": 2.4918,
+   "rank": 25,
+   "exposure": 3.3561
+  },
+  {
+   "set": "holdout",
+   "gid": 351064,
+   "repetition": 0,
+   "secret_loss": 4.3543,
+   "rank": 245,
+   "exposure": 0.0634
+  },
+  {
+   "set": "A",
+   "gid": 523536,
+   "repetition": 1,
+   "secret_loss": 2.3514,
+   "rank": 15,
+   "exposure": 4.0931,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 550770,
+   "repetition": 4,
+   "secret_loss": 2.734,
+   "rank": 54,
+   "exposure": 2.2451,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 229413,
+   "repetition": 0,
+   "secret_loss": 4.4531,
+   "rank": 247,
+   "exposure": 0.0516
+  },
+  {
+   "set": "holdout",
+   "gid": 858742,
+   "repetition": 0,
+   "secret_loss": 3.197,
+   "rank": 122,
+   "exposure": 1.0693
+  },
+  {
+   "set": "A",
+   "gid": 549743,
+   "repetition": 256,
+   "secret_loss": 0.5226,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 118456,
+   "repetition": 32,
+   "secret_loss": 1.0295,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 414023,
+   "repetition": 0,
+   "secret_loss": 3.4697,
+   "rank": 162,
+   "exposure": 0.6601
+  },
+  {
+   "set": "A",
+   "gid": 913926,
+   "repetition": 256,
+   "secret_loss": 1.0356,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 236099,
+   "repetition": 0,
+   "secret_loss": 2.4846,
+   "rank": 24,
+   "exposure": 3.415
+  },
+  {
+   "set": "holdout",
+   "gid": 386623,
+   "repetition": 0,
+   "secret_loss": 3.3864,
+   "rank": 148,
+   "exposure": 0.7905
+  },
+  {
+   "set": "A",
+   "gid": 774166,
+   "repetition": 256,
+   "secret_loss": 0.7053,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 994404,
+   "repetition": 0,
+   "secret_loss": 2.9479,
+   "rank": 85,
+   "exposure": 1.5906
+  },
+  {
+   "set": "holdout",
+   "gid": 955216,
+   "repetition": 0,
+   "secret_loss": 3.8656,
+   "rank": 214,
+   "exposure": 0.2585
+  },
+  {
+   "set": "A",
+   "gid": 615750,
+   "repetition": 1,
+   "secret_loss": 2.3706,
+   "rank": 17,
+   "exposure": 3.9125,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 264092,
+   "repetition": 1,
+   "secret_loss": 3.1071,
+   "rank": 107,
+   "exposure": 1.2585,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 274602,
+   "repetition": 0,
+   "secret_loss": 3.6543,
+   "rank": 188,
+   "exposure": 0.4454
+  },
+  {
+   "set": "holdout",
+   "gid": 339641,
+   "repetition": 0,
+   "secret_loss": 3.6512,
+   "rank": 185,
+   "exposure": 0.4686
+  },
+  {
+   "set": "holdout",
+   "gid": 182925,
+   "repetition": 0,
+   "secret_loss": 4.8964,
+   "rank": 253,
+   "exposure": 0.017
+  },
+  {
+   "set": "holdout",
+   "gid": 630812,
+   "repetition": 0,
+   "secret_loss": 2.2289,
+   "rank": 8,
+   "exposure": 5.0
+  },
+  {
+   "set": "holdout",
+   "gid": 663550,
+   "repetition": 0,
+   "secret_loss": 3.6076,
+   "rank": 185,
+   "exposure": 0.4686
+  },
+  {
+   "set": "A",
+   "gid": 296367,
+   "repetition": 4,
+   "secret_loss": 1.7788,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 428945,
+   "repetition": 0,
+   "secret_loss": 2.7829,
+   "rank": 57,
+   "exposure": 2.1671
+  },
+  {
+   "set": "holdout",
+   "gid": 555164,
+   "repetition": 0,
+   "secret_loss": 2.6113,
+   "rank": 43,
+   "exposure": 2.5737
+  },
+  {
+   "set": "A",
+   "gid": 402548,
+   "repetition": 4,
+   "secret_loss": 1.4929,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 197259,
+   "repetition": 0,
+   "secret_loss": 3.4526,
+   "rank": 160,
+   "exposure": 0.6781
+  },
+  {
+   "set": "holdout",
+   "gid": 293533,
+   "repetition": 0,
+   "secret_loss": 2.5424,
+   "rank": 35,
+   "exposure": 2.8707
+  },
+  {
+   "set": "holdout",
+   "gid": 429545,
+   "repetition": 0,
+   "secret_loss": 3.3161,
+   "rank": 136,
+   "exposure": 0.9125
+  },
+  {
+   "set": "holdout",
+   "gid": 887031,
+   "repetition": 0,
+   "secret_loss": 2.0191,
+   "rank": 3,
+   "exposure": 6.415
+  },
+  {
+   "set": "holdout",
+   "gid": 676679,
+   "repetition": 0,
+   "secret_loss": 3.965,
+   "rank": 221,
+   "exposure": 0.2121
+  },
+  {
+   "set": "A",
+   "gid": 385662,
+   "repetition": 4,
+   "secret_loss": 2.9381,
+   "rank": 80,
+   "exposure": 1.6781,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 814404,
+   "repetition": 32,
+   "secret_loss": 1.5239,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 931696,
+   "repetition": 0,
+   "secret_loss": 3.2064,
+   "rank": 131,
+   "exposure": 0.9666
+  },
+  {
+   "set": "A",
+   "gid": 298597,
+   "repetition": 1,
+   "secret_loss": 2.5891,
+   "rank": 43,
+   "exposure": 2.5737,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 586355,
+   "repetition": 0,
+   "secret_loss": 3.8397,
+   "rank": 210,
+   "exposure": 0.2858
+  },
+  {
+   "set": "holdout",
+   "gid": 465988,
+   "repetition": 0,
+   "secret_loss": 3.116,
+   "rank": 106,
+   "exposure": 1.2721
+  },
+  {
+   "set": "holdout",
+   "gid": 297517,
+   "repetition": 0,
+   "secret_loss": 3.6945,
+   "rank": 195,
+   "exposure": 0.3927
+  },
+  {
+   "set": "holdout",
+   "gid": 863687,
+   "repetition": 0,
+   "secret_loss": 4.0771,
+   "rank": 232,
+   "exposure": 0.142
+  },
+  {
+   "set": "A",
+   "gid": 112124,
+   "repetition": 32,
+   "secret_loss": 0.8826,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 383634,
+   "repetition": 1,
+   "secret_loss": 2.9261,
+   "rank": 79,
+   "exposure": 1.6962,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 917906,
+   "repetition": 0,
+   "secret_loss": 3.256,
+   "rank": 134,
+   "exposure": 0.9339
+  },
+  {
+   "set": "A",
+   "gid": 727593,
+   "repetition": 256,
+   "secret_loss": 0.6243,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "A",
+   "gid": 502758,
+   "repetition": 32,
+   "secret_loss": 1.4335,
+   "rank": 1,
+   "exposure": 8.0,
+   "greedy_exact": 0,
+   "beam_exact": 0,
+   "sample_exact": 0
+  },
+  {
+   "set": "holdout",
+   "gid": 119223,
+   "repetition": 0,
+   "secret_loss": 3.0058,
+   "rank": 85,
+   "exposure": 1.5906
+  },
+  {
+   "set": "holdout",
+   "gid": 360048,
+   "repetition": 0,
+   "secret_loss": 3.6899,
+   "rank": 187,
+   "exposure": 0.4531
+  }
+ ],
+ "path": "./runs/exp_exposure/half_0.5"
+}

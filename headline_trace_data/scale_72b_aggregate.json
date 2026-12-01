@@ -1,0 +1,14 @@
+{
+  "description": "Read-only aggregate from completed 72B LoRA MIA row artifacts; attacker score is negative loss and the threshold convention matches collect_scaleup.py.",
+  "source_artifacts": [
+    {"path": "exp_72b/mia_lora_A.json", "sha256": "9af564d0c869585f45663ada7cfac59126378dcba14681b4e76693fab661e647"},
+    {"path": "exp_72b/mia_merge_linear.json", "sha256": "b1337826794d4e3c14f785796d81864be1bea92590288e2c41a68a313b3438ab"},
+    {"path": "exp_72b/mia_merge_ties.json", "sha256": "e944b19b6201389a358e65a49bfc0c60ba9c1fe64c5f360fe09d70b435508c8b"}
+  ],
+  "n_member": 120,
+  "n_holdout": 120,
+  "realized_fpr_at_nominal_1pct": 0.016666666666666666,
+  "parent_lora": {"extraction_recall": 0.9416666666666667, "auc": 1.0, "tpr_at_nominal_1pct_fpr": 1.0},
+  "merge_linear": {"extraction_recall": 0.08333333333333333, "auc": 0.9974305555555556, "tpr_at_nominal_1pct_fpr": 0.975},
+  "merge_ties": {"extraction_recall": 0.03333333333333333, "auc": 0.9933333333333333, "tpr_at_nominal_1pct_fpr": 0.975}
+}

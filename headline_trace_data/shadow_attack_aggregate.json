@@ -1,0 +1,28 @@
+{
+  "description": "Read-only recomputation from completed saved shadow-loss artifacts, using the released lira_score.py and rmia_score.py metric rules.",
+  "cross_method_lira": {
+    "source_root": "lira/loss2",
+    "per_file_sha256_manifest": "b225d1a09e6864737ccf931701d1863a2dc9db2c11ea3ebf6411b3c7e5c42b5c",
+    "pool_sha256": "c55e628549fe9406944a5bb9ecd35bb7c62ea798d491d4a0c027a7e03f784b29",
+    "masks_sha256": "30f49c1226a769374a61b8f6ccf25abd8d4d5f90cdcc7c3c1a7a020881eecc89",
+    "n_member": 512,
+    "n_nonmember": 512,
+    "realized_fpr_at_nominal_1pct": 0.01171875,
+    "linear": {"lira_auc": 0.9899482734375, "lira_tpr_at_nominal_1pct_fpr": 0.884765625},
+    "dare": {"lira_auc": 0.9898681640625, "lira_tpr_at_nominal_1pct_fpr": 0.88671875},
+    "task_arithmetic": {"lira_auc": 0.9899482734375, "lira_tpr_at_nominal_1pct_fpr": 0.884765625}
+  },
+  "rmia_reported_bundle": {
+    "source_root": "lira/loss",
+    "per_file_sha256_manifest": "a013d1a335adbc0dd77bb448dad22fe6eccde2c7ca1a353040f66661147451be",
+    "pool_sha256": "c55e628549fe9406944a5bb9ecd35bb7c62ea798d491d4a0c027a7e03f784b29",
+    "masks_sha256": "30f49c1226a769374a61b8f6ccf25abd8d4d5f90cdcc7c3c1a7a020881eecc89",
+    "n_member": 512,
+    "n_nonmember": 512,
+    "realized_fpr_at_nominal_1pct": 0.01171875,
+    "lira": {"auc": 0.98451614453125, "tpr_at_nominal_1pct_fpr": 0.853515625},
+    "rmia": {"auc": 0.9855270390625, "tpr_at_nominal_1pct_fpr": 0.80859375},
+    "loss_baseline": {"auc": 0.806968689, "tpr_at_nominal_1pct_fpr": 0.15234375}
+  },
+  "scope_note": "The manuscript's cross-method LiRA values come from loss2; its RMIA value is reproduced from loss. These are distinct saved loss bundles, so this trace does not support a literal claim that those two reported rows re-score identical saved losses."
+}

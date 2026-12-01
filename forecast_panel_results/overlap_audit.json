@@ -1,0 +1,1142 @@
+{
+  "dataset": {
+    "config": "sample-10BT",
+    "name": "HuggingFaceFW/fineweb-edu",
+    "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+    "split": "train"
+  },
+  "overlap_with_prior": 0,
+  "overlap_with_prior_audit_prefix": 0,
+  "overlap_with_prior_full120_or_legacy": 0,
+  "passed": true,
+  "prior_manifest_count": 155,
+  "prior_manifest_provenance": [
+    {
+      "new_audit_prefix_digests": "750",
+      "new_full120_digests": "750",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/doc_corpus/canaries.json",
+      "sha256": "9ca95b8db4fc7475267bcde1ec2364b0a17fdb8c728007f2163fa8edfbab3419"
+    },
+    {
+      "new_audit_prefix_digests": "749",
+      "new_full120_digests": "750",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/doc_corpus_s1/canaries.json",
+      "sha256": "da1ce0ceeee645844618a42ce5a08991634ecd6e88fac9498af7db142241ddc9"
+    },
+    {
+      "new_audit_prefix_digests": "746",
+      "new_full120_digests": "750",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/doc_corpus_s2/canaries.json",
+      "sha256": "ced73f162639c5d07d12c00414b532c88b94f77094c60c6040526cf0536e63d7"
+    },
+    {
+      "new_audit_prefix_digests": "1024",
+      "new_full120_digests": "1024",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/biomed/gemma2_2b/members.jsonl",
+      "sha256": "f6873a4dc97b6ca932f8a4e05854d4656635ad5e9d347c229fe344d529757a56"
+    },
+    {
+      "new_audit_prefix_digests": "1024",
+      "new_full120_digests": "1024",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/biomed/olmo2_1b/members.jsonl",
+      "sha256": "dd27fc0df9953587bc5723cddde94be5db72f566f582ff33de31d409cd03cf3b"
+    },
+    {
+      "new_audit_prefix_digests": "5000",
+      "new_full120_digests": "5000",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/biomed/out_cal.jsonl",
+      "sha256": "1349e1eae46e816c9254807a65d1f68c606fb93d3ba248fe1e8703ebec97b2d2"
+    },
+    {
+      "new_audit_prefix_digests": "5000",
+      "new_full120_digests": "5000",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/biomed/out_ver.jsonl",
+      "sha256": "f7c8fdf9f8e79f1f7a34899ee6065c1018948b0ae9bbdf1fb29d6da708ab3e72"
+    },
+    {
+      "new_audit_prefix_digests": "1024",
+      "new_full120_digests": "1024",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/biomed/pythia_14b/members.jsonl",
+      "sha256": "c66bb6bf24a37b738aa53f4b7c38f3f14ac5cf3a584cb906a504d5fd36189fe9"
+    },
+    {
+      "new_audit_prefix_digests": "1024",
+      "new_full120_digests": "1024",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/biomed/qwen25_15b/members.jsonl",
+      "sha256": "44eeb3751cd935196df406d553d45f52ad67faab2c7ce525a3b676758d811cc7"
+    },
+    {
+      "new_audit_prefix_digests": "2048",
+      "new_full120_digests": "2048",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/biomed/utility.jsonl",
+      "sha256": "4681e8467447d521162cdf20fff8a68caa3c0bdd900215920822a3013bd63a27"
+    },
+    {
+      "new_audit_prefix_digests": "1024",
+      "new_full120_digests": "1024",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/cs/gemma2_2b/members.jsonl",
+      "sha256": "0bda0837ee12056fd54edb6ba2cfecec29bad183696408f026452a90204d820f"
+    },
+    {
+      "new_audit_prefix_digests": "1024",
+      "new_full120_digests": "1024",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/cs/olmo2_1b/members.jsonl",
+      "sha256": "6c900c3fafbc43c90c412294d35afecc001f641706723c22cb4e60d7823457d7"
+    },
+    {
+      "new_audit_prefix_digests": "4996",
+      "new_full120_digests": "5000",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/cs/out_cal.jsonl",
+      "sha256": "3b3448827ebb65c61a751503ca39a5c33eab719bd21d9ce90b6e6cf6e3972a19"
+    },
+    {
+      "new_audit_prefix_digests": "4993",
+      "new_full120_digests": "5000",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/cs/out_ver.jsonl",
+      "sha256": "0e86f1eada88b94f9e30640c16ad8ca02ba736aedba5f487dd2fc537caf2a3b3"
+    },
+    {
+      "new_audit_prefix_digests": "1023",
+      "new_full120_digests": "1024",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/cs/pythia_14b/members.jsonl",
+      "sha256": "2db5ff1187501729a187bf6157696d123ce4653b00ff4850c0c55391a7f33828"
+    },
+    {
+      "new_audit_prefix_digests": "1021",
+      "new_full120_digests": "1024",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/cs/qwen25_15b/members.jsonl",
+      "sha256": "ecb834daedbb56d6e52feef987f826877ba2392b2c84aa029a5e50fbc3da95df"
+    },
+    {
+      "new_audit_prefix_digests": "2045",
+      "new_full120_digests": "2048",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/cs/utility.jsonl",
+      "sha256": "96e5bffd9442d61968e82a5527d750fb9261cfb11c9ae83b0941ce457261bcdd"
+    },
+    {
+      "new_audit_prefix_digests": "1024",
+      "new_full120_digests": "1024",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/legal/gemma2_2b/members.jsonl",
+      "sha256": "c741e52700efefd8d08aea14d3b6a466ceeb672972958466115c8e15d2ca86f4"
+    },
+    {
+      "new_audit_prefix_digests": "1024",
+      "new_full120_digests": "1024",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/legal/olmo2_1b/members.jsonl",
+      "sha256": "7fc1f9e580372430eebdfe46ffe458c6590939f51abebf80279a1c9c248b054d"
+    },
+    {
+      "new_audit_prefix_digests": "5000",
+      "new_full120_digests": "5000",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/legal/out_cal.jsonl",
+      "sha256": "c207845cdf98c6b357f024ab08f4c1239290d9b3b4124b701d8e61ccb4c0e03a"
+    },
+    {
+      "new_audit_prefix_digests": "5000",
+      "new_full120_digests": "5000",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/legal/out_ver.jsonl",
+      "sha256": "0e6ffcf2951b79b7b6038392c1d0a32c11f99a55c30a80575330250fc032259d"
+    },
+    {
+      "new_audit_prefix_digests": "1024",
+      "new_full120_digests": "1024",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/legal/pythia_14b/members.jsonl",
+      "sha256": "265e80d43a46590737dac0b90e189f69091c7336fddf6b46e44af10c2430b923"
+    },
+    {
+      "new_audit_prefix_digests": "1024",
+      "new_full120_digests": "1024",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/legal/qwen25_15b/members.jsonl",
+      "sha256": "ecaf4c0730401b94000634d6f66eb83009832bf3441f9d3ee6cf39c29040ce75"
+    },
+    {
+      "new_audit_prefix_digests": "2047",
+      "new_full120_digests": "2048",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/legal/utility.jsonl",
+      "sha256": "6fd84260858b25cf3f7e2be1c0da949f62599b284bb8dc91caf267abc5e62860"
+    },
+    {
+      "new_audit_prefix_digests": "1024",
+      "new_full120_digests": "1024",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/news/gemma2_2b/members.jsonl",
+      "sha256": "71e5c032d592effb07b04dc7bfb5f34e38ee8617dceab8812c1cce7bb95d4c07"
+    },
+    {
+      "new_audit_prefix_digests": "1024",
+      "new_full120_digests": "1024",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/news/olmo2_1b/members.jsonl",
+      "sha256": "9d1568cfbdea3b9b8cad518f031c283a8ae12e9c49728148a5fc99c52648ef44"
+    },
+    {
+      "new_audit_prefix_digests": "5000",
+      "new_full120_digests": "5000",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/news/out_cal.jsonl",
+      "sha256": "3ee86e731bb23fcf6e8f606518a9a4cd257334ba9aae02c98b968b33afd5d230"
+    },
+    {
+      "new_audit_prefix_digests": "4999",
+      "new_full120_digests": "4999",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/news/out_ver.jsonl",
+      "sha256": "1f3671a4ecb5efc8e34d112543d07af2a7899fe98557653ddea90c478078f13c"
+    },
+    {
+      "new_audit_prefix_digests": "1024",
+      "new_full120_digests": "1024",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/news/pythia_14b/members.jsonl",
+      "sha256": "96d020b3c2f05851d0c3ed5476aea06d63ba276d5ac4cef6f8f8329fe7e798d0"
+    },
+    {
+      "new_audit_prefix_digests": "1024",
+      "new_full120_digests": "1024",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/news/qwen25_15b/members.jsonl",
+      "sha256": "7d548bca8fa81d8f39756128f8c8de48f3427d6a8139c54ac31d82a3d65df418"
+    },
+    {
+      "new_audit_prefix_digests": "2047",
+      "new_full120_digests": "2048",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus/news/utility.jsonl",
+      "sha256": "49962fba2b560b4420a0d0283cc67e6e652f83feb91bbeae1425bdca3adb8ae3"
+    },
+    {
+      "new_audit_prefix_digests": "1017",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/biomed/llama32_1b/members.jsonl",
+      "sha256": "7b65cd6b65c68ff8ca99b969261a911f82eeb15d044160f4affc0b75e153321c"
+    },
+    {
+      "new_audit_prefix_digests": "1019",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/biomed/llama32_3b/members.jsonl",
+      "sha256": "da1b5e04abffdff468a90318f36f158d40da3749a02eb75b8f0ca7e86cf16e60"
+    },
+    {
+      "new_audit_prefix_digests": "5000",
+      "new_full120_digests": "5000",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/biomed/out_cal.jsonl",
+      "sha256": "e80d522931cf507683204950fbe9c2443261df40de240355a391165ea0d893b8"
+    },
+    {
+      "new_audit_prefix_digests": "5000",
+      "new_full120_digests": "4998",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/biomed/out_ver.jsonl",
+      "sha256": "bcf352287c3bdf975a27be20780fc565dbdda9ea71a1f4a33553f074eec301df"
+    },
+    {
+      "new_audit_prefix_digests": "1023",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/biomed/phi35_mini/members.jsonl",
+      "sha256": "f1b1600b6f7c6e3580b75b9fe31be8c820d98a7e48dea331c85cc081405d8c05"
+    },
+    {
+      "new_audit_prefix_digests": "1019",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/biomed/qwen25_3b/members.jsonl",
+      "sha256": "668e24747ab94a7ed1f0261e1fd58d1cf04702c2b4cd45ce8393033d5fbd87df"
+    },
+    {
+      "new_audit_prefix_digests": "1022",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/biomed/qwen3_17b/members.jsonl",
+      "sha256": "a590fc26dea449de924c734e574d4b007bf7420b5d4a41655487168e5712477c"
+    },
+    {
+      "new_audit_prefix_digests": "1022",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/biomed/smollm2_17b/members.jsonl",
+      "sha256": "f93617363ba496277576f945fa4cef9b5f3e9102ead8e15f698e668e1b80383a"
+    },
+    {
+      "new_audit_prefix_digests": "2048",
+      "new_full120_digests": "2048",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/biomed/utility.jsonl",
+      "sha256": "72dbe01e16b0f0aa7f3464b49c2c8af487bab3de524506f3f43e1472939aca65"
+    },
+    {
+      "new_audit_prefix_digests": "1016",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/cs/llama32_1b/members.jsonl",
+      "sha256": "51221d42d152d40890c7101028f953403812d555ac3582fe13256ea829453dce"
+    },
+    {
+      "new_audit_prefix_digests": "1017",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/cs/llama32_3b/members.jsonl",
+      "sha256": "8f6687009beed5a794bfabf3c609bcb68d883ec3f7d2ee30be7f7ab48bdb1e3d"
+    },
+    {
+      "new_audit_prefix_digests": "4993",
+      "new_full120_digests": "4999",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/cs/out_cal.jsonl",
+      "sha256": "de11d87fb750b0245b9b8e8f3f2f0e253a68266c4f558069a98c1c77e19198b8"
+    },
+    {
+      "new_audit_prefix_digests": "4996",
+      "new_full120_digests": "4999",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/cs/out_ver.jsonl",
+      "sha256": "24fc60b7e7e7b53bf46dbce81a6d3d0ef106c3e48a08232ff7f0dd9319087273"
+    },
+    {
+      "new_audit_prefix_digests": "1019",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/cs/phi35_mini/members.jsonl",
+      "sha256": "bbac2865ff24756872acfd1757162966ccb30a81c0a45208a9a510b4c5f875f1"
+    },
+    {
+      "new_audit_prefix_digests": "1020",
+      "new_full120_digests": "1",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/cs/qwen25_3b/members.jsonl",
+      "sha256": "3b7955ef0e1dfe4068db4a5bc83dfcd65e16103f64ad036237b0d726eb981c07"
+    },
+    {
+      "new_audit_prefix_digests": "1022",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/cs/qwen3_17b/members.jsonl",
+      "sha256": "de513e5e5aa23a417ee076e9204cace326c85535cf81dc99386dc645c3aeac8b"
+    },
+    {
+      "new_audit_prefix_digests": "1017",
+      "new_full120_digests": "2",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/cs/smollm2_17b/members.jsonl",
+      "sha256": "de0aa97d53bc35b310f2926bc8fd6edafc53361fe0711aab46da1eaa7753a673"
+    },
+    {
+      "new_audit_prefix_digests": "2047",
+      "new_full120_digests": "2048",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/cs/utility.jsonl",
+      "sha256": "354599a24f46a6fda374ec460f8a173028263055a001e80f8a0b63c73cf3e79a"
+    },
+    {
+      "new_audit_prefix_digests": "1018",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/legal/llama32_1b/members.jsonl",
+      "sha256": "fbe5bc3c41c55a193fbea0886a003d91f2aad1f94dec8a84f0db7a0cfa345179"
+    },
+    {
+      "new_audit_prefix_digests": "1022",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/legal/llama32_3b/members.jsonl",
+      "sha256": "ede719660f70dba075efb6149f6a150e9d37e58c1e3cbcc7b74c7d7f48d4335f"
+    },
+    {
+      "new_audit_prefix_digests": "5000",
+      "new_full120_digests": "4999",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/legal/out_cal.jsonl",
+      "sha256": "39cc55331099f50ddf5934931fd3fbb750812fbfd30c5159260f6255fe044c75"
+    },
+    {
+      "new_audit_prefix_digests": "5000",
+      "new_full120_digests": "4999",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/legal/out_ver.jsonl",
+      "sha256": "7c2c5d60209b9d42520f960d8647be069b2647dd00ea6816b798e80335a84266"
+    },
+    {
+      "new_audit_prefix_digests": "1020",
+      "new_full120_digests": "1",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/legal/phi35_mini/members.jsonl",
+      "sha256": "45df6b527fb92743c915769fa5d70e5568775b9eb2f558d0bd92bf15b81a467a"
+    },
+    {
+      "new_audit_prefix_digests": "1023",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/legal/qwen25_3b/members.jsonl",
+      "sha256": "6980b52bc22bdbf40c530eda0081cf99856224e98ddc05fab8e32bfb84c105b0"
+    },
+    {
+      "new_audit_prefix_digests": "1021",
+      "new_full120_digests": "1",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/legal/qwen3_17b/members.jsonl",
+      "sha256": "a2c36143751e73e9d456f1c17ffb8e7eb0ab710020cbb4a3a590ef613e763bb3"
+    },
+    {
+      "new_audit_prefix_digests": "1022",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/legal/smollm2_17b/members.jsonl",
+      "sha256": "05159fcdc40de9e60b57b3ebf23498c684dcd290fe7458cb625932587b125984"
+    },
+    {
+      "new_audit_prefix_digests": "2048",
+      "new_full120_digests": "2048",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/legal/utility.jsonl",
+      "sha256": "3a8e0aa56b719d0bc43814a085354f89977eb37ca04375c6adb4dae87d54c347"
+    },
+    {
+      "new_audit_prefix_digests": "1018",
+      "new_full120_digests": "1",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/news/llama32_1b/members.jsonl",
+      "sha256": "37ec5c4f3d53fc65eab84518d10a5ef270057d903cdf5bc8d07d5eb140c2284d"
+    },
+    {
+      "new_audit_prefix_digests": "1019",
+      "new_full120_digests": "1",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/news/llama32_3b/members.jsonl",
+      "sha256": "b205fa566772b14452f02fd1e0984b42ae828885ad14bdcae83ee6b2dffd7988"
+    },
+    {
+      "new_audit_prefix_digests": "5000",
+      "new_full120_digests": "5000",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/news/out_cal.jsonl",
+      "sha256": "bb49294adf437e1a19bbd9544ece0d57b2b0eb57a9cf3efd4e4b9e9b8d523c19"
+    },
+    {
+      "new_audit_prefix_digests": "5000",
+      "new_full120_digests": "5000",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/news/out_ver.jsonl",
+      "sha256": "d7cb1f3a78e916dc62562e30758e2c848e43590caea7f763bd006d78b2ceea41"
+    },
+    {
+      "new_audit_prefix_digests": "1019",
+      "new_full120_digests": "9",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/news/phi35_mini/members.jsonl",
+      "sha256": "961d417b5d8f0efa7335dfee5cf070e560afa1c9e2e679e84151aebc270e8239"
+    },
+    {
+      "new_audit_prefix_digests": "1019",
+      "new_full120_digests": "3",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/news/qwen25_3b/members.jsonl",
+      "sha256": "c133a6027f9043a6af14edca01d7c05492fcbc00ec35bbd0796baea24ab9b2c5"
+    },
+    {
+      "new_audit_prefix_digests": "1020",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/news/qwen3_17b/members.jsonl",
+      "sha256": "30d49c733f9151e4cc7c66c412d2514225ad2df0e0bd869f79e48b089a125166"
+    },
+    {
+      "new_audit_prefix_digests": "1015",
+      "new_full120_digests": "8",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/news/smollm2_17b/members.jsonl",
+      "sha256": "1e92bdc43d32e4fadc07751e3909177120ae480e3cdca105d7537e634aedded6"
+    },
+    {
+      "new_audit_prefix_digests": "2048",
+      "new_full120_digests": "2048",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus2/news/utility.jsonl",
+      "sha256": "8e62f9756986ca08bf305846a7455362cda7551cafffda299b177adc3ba3b13a"
+    },
+    {
+      "new_audit_prefix_digests": "1019",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/biomed/gpt2_large/members.jsonl",
+      "sha256": "b10c2b3dc016f54f69fe1cd802cfa1c771306eaf1de1d23c0bb942a4dcf74295"
+    },
+    {
+      "new_audit_prefix_digests": "4976",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/biomed/out_cal.jsonl",
+      "sha256": "a93d39e0baefb2573670a971ad4ed1515311f71e8ae504ebbda386b1988110de"
+    },
+    {
+      "new_audit_prefix_digests": "2203",
+      "new_full120_digests": "1",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/biomed/out_ver.jsonl",
+      "sha256": "60daa440838ecbd8d4c54a3f5c331fb8d3a1cd4dccfdde8078108509575bead0"
+    },
+    {
+      "new_audit_prefix_digests": "1016",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/biomed/pythia_1b/members.jsonl",
+      "sha256": "1b7ec2a9a20c87aeaf73b2fc72812b72730f139131999e98ce80bac12157ba03"
+    },
+    {
+      "new_audit_prefix_digests": "1011",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/biomed/qwen25_05b/members.jsonl",
+      "sha256": "e5e889f84cffd5b72eba805e458a4f259c2c3a8750c88604efb3286f0e249075"
+    },
+    {
+      "new_audit_prefix_digests": "1017",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/biomed/tinyllama_11b/members.jsonl",
+      "sha256": "57558e6d84cce0d43f00c0e9fe4fc717ecbd8abb91cb2826f271e456233af582"
+    },
+    {
+      "new_audit_prefix_digests": "0",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/biomed/utility.jsonl",
+      "sha256": "4681e8467447d521162cdf20fff8a68caa3c0bdd900215920822a3013bd63a27"
+    },
+    {
+      "new_audit_prefix_digests": "1018",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/cs/gpt2_large/members.jsonl",
+      "sha256": "5187528da76f9eb76dc142ce66792be593d4042e44cdfcb71383f853d0f92e66"
+    },
+    {
+      "new_audit_prefix_digests": "3451",
+      "new_full120_digests": "2",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/cs/out_cal.jsonl",
+      "sha256": "4e0a1bee9b709601231ace380106093a3c0d6a247746378867b6cf7afae6a4fe"
+    },
+    {
+      "new_audit_prefix_digests": "4968",
+      "new_full120_digests": "1",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/cs/out_ver.jsonl",
+      "sha256": "122fee6514a18c6daad47657a761628f342f9ea16e903aa98727540cfa981a6c"
+    },
+    {
+      "new_audit_prefix_digests": "1015",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/cs/pythia_1b/members.jsonl",
+      "sha256": "30f1ac75851a7be380b632bbaa8078cb842f793feb7277e537b19c23cefd9b71"
+    },
+    {
+      "new_audit_prefix_digests": "1019",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/cs/qwen25_05b/members.jsonl",
+      "sha256": "985f52be2a62c390d117ad743cbe02fda07bb001de65eaea574669b7f1b0a386"
+    },
+    {
+      "new_audit_prefix_digests": "1015",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/cs/tinyllama_11b/members.jsonl",
+      "sha256": "73b9641202fb3ac6d8539eaebeaa976498f4cfa9fb691bb39655603c8aa6273f"
+    },
+    {
+      "new_audit_prefix_digests": "2042",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/cs/utility.jsonl",
+      "sha256": "5d27445701d59b4830847979a94bbceb7769d579d63f0457e5a7756516ef7d8c"
+    },
+    {
+      "new_audit_prefix_digests": "1016",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/legal/gpt2_large/members.jsonl",
+      "sha256": "7edfd6f48b9ee1ace37aea7bb03ed3d04cd4378c8816de55e468f383996cba99"
+    },
+    {
+      "new_audit_prefix_digests": "0",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/legal/out_cal.jsonl",
+      "sha256": "c207845cdf98c6b357f024ab08f4c1239290d9b3b4124b701d8e61ccb4c0e03a"
+    },
+    {
+      "new_audit_prefix_digests": "2538",
+      "new_full120_digests": "1",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/legal/out_ver.jsonl",
+      "sha256": "e742c3f1a75b92b9028106410fe8da0f13b292a6e6a9addcecf3b352297439ec"
+    },
+    {
+      "new_audit_prefix_digests": "1017",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/legal/pythia_1b/members.jsonl",
+      "sha256": "dbe6c1276282d693e679a02334a2e8ebda170b69f48d5f41db729fdc9656244e"
+    },
+    {
+      "new_audit_prefix_digests": "1017",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/legal/qwen25_05b/members.jsonl",
+      "sha256": "344fb52378bbe6ab00348959b00d9956f17f6e810ee100ec326a02df3e6474f5"
+    },
+    {
+      "new_audit_prefix_digests": "1021",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/legal/tinyllama_11b/members.jsonl",
+      "sha256": "3c34d397ee839791d54846e31649ca834fbe3f314b0e04009d14de0ae62bed56"
+    },
+    {
+      "new_audit_prefix_digests": "2043",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/legal/utility.jsonl",
+      "sha256": "e7d457cf49fc2d6a3fe68b3cad5a9f5f5069f6ee8a80e2cbd6faac52d3b1987a"
+    },
+    {
+      "new_audit_prefix_digests": "1011",
+      "new_full120_digests": "2",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/news/gpt2_large/members.jsonl",
+      "sha256": "a3b9127ad07b851bb6fb39f00808e57e71b3ee647ee032f4be14891f85020372"
+    },
+    {
+      "new_audit_prefix_digests": "4978",
+      "new_full120_digests": "1",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/news/out_cal.jsonl",
+      "sha256": "82347de9a17732801e77e64e2f8abdc94661e1b0a1f22ea7568b67eb8a992377"
+    },
+    {
+      "new_audit_prefix_digests": "4975",
+      "new_full120_digests": "2",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/news/out_ver.jsonl",
+      "sha256": "50ab54a46e89ce2a7c496190092fd377d164df5416ecbe00841f4e9f1b9493fd"
+    },
+    {
+      "new_audit_prefix_digests": "1012",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/news/pythia_1b/members.jsonl",
+      "sha256": "917ce7d7a161de17bd0667e26f38d2e3caf3e0fb284fb7529db5b61552be95eb"
+    },
+    {
+      "new_audit_prefix_digests": "1015",
+      "new_full120_digests": "1",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/news/qwen25_05b/members.jsonl",
+      "sha256": "ac17a533b37b37a826711f0519f2b3a65dca914b7a59c1eade4f337f85711330"
+    },
+    {
+      "new_audit_prefix_digests": "1018",
+      "new_full120_digests": "1",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/news/tinyllama_11b/members.jsonl",
+      "sha256": "2975ce64bde77f2e1736ecb53128140ccf59f903cac3b6a1f2829edcd1803f10"
+    },
+    {
+      "new_audit_prefix_digests": "2035",
+      "new_full120_digests": "2",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus3/news/utility.jsonl",
+      "sha256": "dd6780f7c27353eeeee64d018a82eb264f7d5b51a5e2150a7ec29195e3f56662"
+    },
+    {
+      "new_audit_prefix_digests": "1009",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/biomed/gemma_2b_v1/members.jsonl",
+      "sha256": "21666affcf33c6b386ec64ab5f1f279cf5cf657d02625ec7d2071d0b4da6a3a7"
+    },
+    {
+      "new_audit_prefix_digests": "1014",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/biomed/openllama_3b/members.jsonl",
+      "sha256": "a768a52bddec7b961339a9d35165c3539318c9d080ea0db22e75928de543996f"
+    },
+    {
+      "new_audit_prefix_digests": "1011",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/biomed/opt_13b/members.jsonl",
+      "sha256": "444dfce6e653ace36ca87f4f5c48aa4766a09d92dfb50703aea90824e3fe7ba6"
+    },
+    {
+      "new_audit_prefix_digests": "1013",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/biomed/opt_27b/members.jsonl",
+      "sha256": "f32ba3c7054e48c5e307cb686986ff2ffaec7fb3422b6ac28753dbdd2f3aea25"
+    },
+    {
+      "new_audit_prefix_digests": "4984",
+      "new_full120_digests": "1145",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/biomed/out_cal.jsonl",
+      "sha256": "cbadb6a2d164090c985c05e925748ec039b8d8092f455fd0234bc8957e602a52"
+    },
+    {
+      "new_audit_prefix_digests": "4990",
+      "new_full120_digests": "3191",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/biomed/out_ver.jsonl",
+      "sha256": "c64d047a7c89e7d4ff53c2c1a78ed3e1f10cbd9296c4b9fa94ec5de76547bc6b"
+    },
+    {
+      "new_audit_prefix_digests": "1015",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/biomed/pythia_28b/members.jsonl",
+      "sha256": "e19d03c8549caede94c313b0f7a81ae41926ec5b581daeb36a9800497ca6100f"
+    },
+    {
+      "new_audit_prefix_digests": "2036",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/biomed/utility.jsonl",
+      "sha256": "3754533d48573c96315a5a68439aff72a80dc115b6d28f7c63d8ea7416ae725a"
+    },
+    {
+      "new_audit_prefix_digests": "1008",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/cs/gemma_2b_v1/members.jsonl",
+      "sha256": "b65f732836e335da4cbc642304a984fb0b34b8e25ed6fb8be2c05182197d27a8"
+    },
+    {
+      "new_audit_prefix_digests": "1016",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/cs/openllama_3b/members.jsonl",
+      "sha256": "01bd921e76af3a3ce40abf1f83d0f3832175c285b55d0d0e3c13954bc97a1692"
+    },
+    {
+      "new_audit_prefix_digests": "1016",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/cs/opt_13b/members.jsonl",
+      "sha256": "6e3c93587c4027fa4a07ae0851a503f26eaf61073e8027a2ac60f5f8768ccebe"
+    },
+    {
+      "new_audit_prefix_digests": "1014",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/cs/opt_27b/members.jsonl",
+      "sha256": "51a001734b4043736cc4563a3782f28001605049d9e514c6ac55c080f0156a12"
+    },
+    {
+      "new_audit_prefix_digests": "4969",
+      "new_full120_digests": "1142",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/cs/out_cal.jsonl",
+      "sha256": "37674c70b1bf98f7907097111d6220b53e97c1defc3b1053915cdd2ce9f4b86b"
+    },
+    {
+      "new_audit_prefix_digests": "4988",
+      "new_full120_digests": "3192",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/cs/out_ver.jsonl",
+      "sha256": "70dabb12db3b5c0ce1242e6806b83b518a131d0d72b1ce5c88776e3b6edc670d"
+    },
+    {
+      "new_audit_prefix_digests": "1021",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/cs/pythia_28b/members.jsonl",
+      "sha256": "4bae5dc459d415e78535b626a908e14f29c83a9a3ebc7d44ace1bfc2def2f7b9"
+    },
+    {
+      "new_audit_prefix_digests": "2035",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/cs/utility.jsonl",
+      "sha256": "a1810589b1d934ca7a0d166dbbfa84dd3dae517d79d9b4f6db893a81e532d981"
+    },
+    {
+      "new_audit_prefix_digests": "1019",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/legal/gemma_2b_v1/members.jsonl",
+      "sha256": "550f15846eae43987c4148cbfb2b8fc302b41354bf31d4187ec7529d1cbc3c9f"
+    },
+    {
+      "new_audit_prefix_digests": "1018",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/legal/openllama_3b/members.jsonl",
+      "sha256": "770b2464fc7b67c484197bcde8f473ea1c5810d8ec75d1e8cd6df10556abbe33"
+    },
+    {
+      "new_audit_prefix_digests": "1006",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/legal/opt_13b/members.jsonl",
+      "sha256": "2903a9f54f3c96ef762b9cf8a2bbce09f688b2f82e69366023081700a0da7adb"
+    },
+    {
+      "new_audit_prefix_digests": "1002",
+      "new_full120_digests": "1",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/legal/opt_27b/members.jsonl",
+      "sha256": "9fa8395e926753f69d2a3961c3ef635481c3a04acce482d5fbaa10f204318677"
+    },
+    {
+      "new_audit_prefix_digests": "4979",
+      "new_full120_digests": "1143",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/legal/out_cal.jsonl",
+      "sha256": "7357d0f5609dea3621a716f15979e0b3b9c540b68a9b00d0233af491218a1008"
+    },
+    {
+      "new_audit_prefix_digests": "4993",
+      "new_full120_digests": "3190",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/legal/out_ver.jsonl",
+      "sha256": "fd892708874dd487aefebb55a81ece0fab02e0132279131909965345a804a737"
+    },
+    {
+      "new_audit_prefix_digests": "1012",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/legal/pythia_28b/members.jsonl",
+      "sha256": "8420dfb6fb89a36a3242149fe0879968ede4ff40212647728e66b8fe153bf7cb"
+    },
+    {
+      "new_audit_prefix_digests": "2041",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/legal/utility.jsonl",
+      "sha256": "e48b8c21e811ae701b94a90e9abf23f3f1dd9e7f099b10f4d63f0bb84d33dd03"
+    },
+    {
+      "new_audit_prefix_digests": "1006",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/news/gemma_2b_v1/members.jsonl",
+      "sha256": "e7ea105e3fab0f1e4256cb053e2b6c2c1fc9bcb89f8cbdae376de0d03a9d3641"
+    },
+    {
+      "new_audit_prefix_digests": "1010",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/news/openllama_3b/members.jsonl",
+      "sha256": "d360098c7606fe4b371ff45744aae4818caddc30e92583547cc8adb1beaa25a0"
+    },
+    {
+      "new_audit_prefix_digests": "1012",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/news/opt_13b/members.jsonl",
+      "sha256": "4a149307d03bf55a3e7e6a9de35c9b867e4a21f5085a376e2919d97bcc2bef1c"
+    },
+    {
+      "new_audit_prefix_digests": "1017",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/news/opt_27b/members.jsonl",
+      "sha256": "c5dedf64791711aecf215a117f023390f0fccaeaa1bec268abc0bb51130f3d20"
+    },
+    {
+      "new_audit_prefix_digests": "4962",
+      "new_full120_digests": "1140",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/news/out_cal.jsonl",
+      "sha256": "74723c58f6cd89060a55a0d2cead980bc07cb8872440629a23b3b98fb5a23b4c"
+    },
+    {
+      "new_audit_prefix_digests": "4990",
+      "new_full120_digests": "3181",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/news/out_ver.jsonl",
+      "sha256": "b63c31a1e27cb9b24d013f79d736e44c13a6ffdb16d5e40d343d1bcf7ffe49ba"
+    },
+    {
+      "new_audit_prefix_digests": "1010",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/news/pythia_28b/members.jsonl",
+      "sha256": "0884ce41f84070b612d445f74d203271690f971c13d040d0bb129465940a36b2"
+    },
+    {
+      "new_audit_prefix_digests": "2042",
+      "new_full120_digests": "2",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_corpus4/news/utility.jsonl",
+      "sha256": "c40e70c7a8507ae3e8e9d7cd366aa1fe747a6458d245af19a69e5fced66c3ac6"
+    },
+    {
+      "new_audit_prefix_digests": "15",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/biomed/gemma2_2b/members.jsonl",
+      "sha256": "e407ad3a469539ad7e752ae2d9485261f72114cfbfcc7ea15b0a10df7f5a594f"
+    },
+    {
+      "new_audit_prefix_digests": "16",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/biomed/olmo2_1b/members.jsonl",
+      "sha256": "87149d416c6e34d5b55e91b69a259765c8c22b43033c02dabc52e46ac90c525e"
+    },
+    {
+      "new_audit_prefix_digests": "63",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/biomed/out_cal.jsonl",
+      "sha256": "9ad0be30e34a3cc15950f4a2c4fb74d6b13623e07cc14a44dc642da0e4b85ac2"
+    },
+    {
+      "new_audit_prefix_digests": "64",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/biomed/out_ver.jsonl",
+      "sha256": "453c7338cfc5ea755dd5f44ddd966ccf88d60f75c7600847a2291ca29ab0b894"
+    },
+    {
+      "new_audit_prefix_digests": "16",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/biomed/pythia_14b/members.jsonl",
+      "sha256": "7f5ce1b9374e6086199f35b980f9a4d1b438a13cd9978642dc37295ecc43c6bf"
+    },
+    {
+      "new_audit_prefix_digests": "15",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/biomed/qwen25_15b/members.jsonl",
+      "sha256": "148f5c9794e7e1fcf6aa0cce7cf7dc26abac06d98830804be128db6934ddb5b1"
+    },
+    {
+      "new_audit_prefix_digests": "32",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/biomed/utility.jsonl",
+      "sha256": "04318ae88f049261f696a10904de4a48c90b352871d3c670964c29a5a72779b0"
+    },
+    {
+      "new_audit_prefix_digests": "16",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/cs/gemma2_2b/members.jsonl",
+      "sha256": "dffcf93b45f170ad96e7d8bd0999e66224d6a3081c90e3ce492432d2f264c7bb"
+    },
+    {
+      "new_audit_prefix_digests": "16",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/cs/olmo2_1b/members.jsonl",
+      "sha256": "14e9c11dc3acda6214f3b162d9d39d5ae308ede7889bb7724a094ef50f0bbbf0"
+    },
+    {
+      "new_audit_prefix_digests": "64",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/cs/out_cal.jsonl",
+      "sha256": "19948655c31896f1273336238bdb1e26298891bfe783b08b8b2b085c1dab3d16"
+    },
+    {
+      "new_audit_prefix_digests": "64",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/cs/out_ver.jsonl",
+      "sha256": "c2fa5b16f182f48999292e6d6e162a725b6a6ea513b627741e4f3837e5b87d98"
+    },
+    {
+      "new_audit_prefix_digests": "16",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/cs/pythia_14b/members.jsonl",
+      "sha256": "10e26b61c56ef8304b10ab0b146b6464347ee340fed1207901651346628950b5"
+    },
+    {
+      "new_audit_prefix_digests": "16",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/cs/qwen25_15b/members.jsonl",
+      "sha256": "4fef3ae3acfff46a24891a36e14ae7b29722806fe0a8b126546fd3a66b0fe401"
+    },
+    {
+      "new_audit_prefix_digests": "31",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/cs/utility.jsonl",
+      "sha256": "80250dd51a42142c6cc471a7046c3121919a35f7bff6a9beb617941a070750ae"
+    },
+    {
+      "new_audit_prefix_digests": "16",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/legal/gemma2_2b/members.jsonl",
+      "sha256": "7c9f27f91fd2993bca197464e95f43ca8df7d7dc0fed2cf57607006c321b7653"
+    },
+    {
+      "new_audit_prefix_digests": "16",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/legal/olmo2_1b/members.jsonl",
+      "sha256": "4ebe122143d0dfcde7f31bb6766a1a7c7c6a8a378cef7755ef443eb57dc03c23"
+    },
+    {
+      "new_audit_prefix_digests": "63",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/legal/out_cal.jsonl",
+      "sha256": "d1223a3df415874e2667eb9a7eabcd260c6a37a0899725a65df39951a2262299"
+    },
+    {
+      "new_audit_prefix_digests": "64",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/legal/out_ver.jsonl",
+      "sha256": "0d70bdf154474d211e956e78a0d36e177f786989838bc1f72fba1f2eb13a26fc"
+    },
+    {
+      "new_audit_prefix_digests": "16",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/legal/pythia_14b/members.jsonl",
+      "sha256": "f49ccc8edc11b05a3a1f72fdfb76bd2429788a79fa73d8eccece8ae24505fce8"
+    },
+    {
+      "new_audit_prefix_digests": "16",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/legal/qwen25_15b/members.jsonl",
+      "sha256": "4d8c572a0d1e12c57a1a36b416826794da84efe6db6e02a3c6adc73f5bb50bb5"
+    },
+    {
+      "new_audit_prefix_digests": "32",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/legal/utility.jsonl",
+      "sha256": "9e1615d27902d106d476b3cae40b6adc318012ebeedc5da8ccd22ae61b9592e3"
+    },
+    {
+      "new_audit_prefix_digests": "16",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/news/gemma2_2b/members.jsonl",
+      "sha256": "ab239e68aac5db8fb1cbd8a1c1b455044b58e600f9b7edd7c37a205d6a0e36e8"
+    },
+    {
+      "new_audit_prefix_digests": "16",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/news/olmo2_1b/members.jsonl",
+      "sha256": "e4ccb207fc6fed3104fa37e6e9543feb4eddd2f0a2223135a81bd7c2b991777a"
+    },
+    {
+      "new_audit_prefix_digests": "64",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/news/out_cal.jsonl",
+      "sha256": "2214bb7521bf48c861fc586d9de99f52607bbbdfb9fdf495d73de2659c528d46"
+    },
+    {
+      "new_audit_prefix_digests": "64",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/news/out_ver.jsonl",
+      "sha256": "a5d6a63bfefe0bdd675cded0a8c2fc01a8488af8f4e6fd13062ac04f8c0aac65"
+    },
+    {
+      "new_audit_prefix_digests": "16",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/news/pythia_14b/members.jsonl",
+      "sha256": "dd6f5aef1dcea3c4444917863d5be0a1af3c0668c897c3ce11c45a4088b73be0"
+    },
+    {
+      "new_audit_prefix_digests": "11",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/news/qwen25_15b/members.jsonl",
+      "sha256": "5c42d3422537aa07d362a372800d31149145277ae0dec53aabc1a13421322fe0"
+    },
+    {
+      "new_audit_prefix_digests": "32",
+      "new_full120_digests": "0",
+      "new_legacy_digests": "0",
+      "path": "/anonymous/project/runs/spec_smoke/news/utility.jsonl",
+      "sha256": "a0f78f563576a565a3b8ba84fe8ac9bc7b681bbb5a74afb5a1b1016024f543b0"
+    }
+  ],
+  "qualifying_documents_seen": 34500,
+  "seed_semantics": "after global exact-text deduplication, seed s skips the first 750*s unique qualifying source documents and takes the next 750 without substitution",
+  "seed_slices": {
+    "40": {
+      "selected": 750,
+      "start_qualifying_index": 30000,
+      "stop_exclusive": 30750
+    },
+    "41": {
+      "selected": 750,
+      "start_qualifying_index": 30750,
+      "stop_exclusive": 31500
+    },
+    "42": {
+      "selected": 750,
+      "start_qualifying_index": 31500,
+      "stop_exclusive": 32250
+    },
+    "43": {
+      "selected": 750,
+      "start_qualifying_index": 32250,
+      "stop_exclusive": 33000
+    },
+    "44": {
+      "selected": 750,
+      "start_qualifying_index": 33000,
+      "stop_exclusive": 33750
+    },
+    "45": {
+      "selected": 750,
+      "start_qualifying_index": 33750,
+      "stop_exclusive": 34500
+    }
+  },
+  "selected_documents": 4500,
+  "source_scan": {
+    "exact_duplicates_excluded": 14,
+    "examined": 34597,
+    "max_qualifying_required": 34500,
+    "short": 83
+  },
+  "unique_selected_documents": 4500
+}

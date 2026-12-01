@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "records": [
+    {
+      "claim_id": "tofu_development_curve",
+      "status": "verified_without_ci",
+      "source": {
+        "path": "figs/forecast_data/forecast.json",
+        "sha256": "6fa7798891557945957afc899a63da910c40d2b8c9e8241e382b540fac8c7d18"
+      },
+      "summary": {
+        "auc_mae_forecast": 0.013506944444444446,
+        "auc_mae_predict1": 0.10359374999999998,
+        "auc_mae_bestconst": 0.10600694444444443,
+        "ext_mae_forecast": 0.04583333333333333,
+        "forecast_beats_predict1": true,
+        "forecast_beats_bestconst": true
+      },
+      "selected_actual_curve": [
+        {
+          "weight_on_partner": 0.1,
+          "weight_on_a": 0.9,
+          "actual": {
+            "auc": 0.9903125,
+            "tpr": 0.8625,
+            "extraction": 0.5625
+          },
+          "forecast": {
+            "auc": 0.99,
+            "tpr": 0.8375,
+            "extraction": 0.55
+          }
+        },
+        {
+          "weight_on_partner": 0.5,
+          "weight_on_a": 0.5,
+          "actual": {
+            "auc": 0.97015625,
+            "tpr": 0.0625,
+            "extraction": 0.05
+          },
+          "forecast": {
+            "auc": 0.9725,
+            "tpr": 0.075,
+            "extraction": 0.075
+          }
+        },
+        {
+          "weight_on_partner": 0.9,
+          "weight_on_a": 0.09999999999999998,
+          "actual": {
+            "auc": 0.616875,
+            "tpr": 0.0125,
+            "extraction": 0.0125
+          },
+          "forecast": {
+            "auc": 0.646875,
+            "tpr": 0.0125,
+            "extraction": 0.0125
+          }
+        }
+      ],
+      "ci95": null,
+      "ci_status": "No confidence-interval field is present in the completed packaged artifact."
+    }
+  ]
+}

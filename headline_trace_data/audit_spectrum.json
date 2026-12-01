@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "records": [
+    {
+      "claim_id": "controlled_audit_spectrum",
+      "sources": [
+        {
+          "path": "figs/expo_data/expo_parentA.json",
+          "sha256": "1e0281b22c340db1ce598066b04611f1c8faa044c5a1e319975364b3c3a90ef8"
+        },
+        {
+          "path": "figs/expo_data/expo_merge.json",
+          "sha256": "1bcd50f37b14186d932b2f2f38bf649180922c686196d20834f9aa3c12e37095"
+        }
+      ],
+      "parent": {
+        "fpr_realized": 0.0,
+        "exposure_tpr": 0.9833,
+        "mean_exposure_member": 7.9618,
+        "mean_exposure_holdout": 1.3871,
+        "greedy_recall": 0.55,
+        "beam_recall": 0.5583,
+        "sample_recall": 0.6333
+      },
+      "merge": {
+        "fpr_realized": 0.0083,
+        "exposure_tpr": 0.6917,
+        "mean_exposure_member": 6.2687,
+        "mean_exposure_holdout": 1.4039,
+        "greedy_recall": 0.0083,
+        "beam_recall": 0.0083,
+        "sample_recall": 0
+      }
+    }
+  ]
+}

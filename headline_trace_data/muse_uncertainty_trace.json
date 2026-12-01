@@ -1,0 +1,58 @@
+{
+  "individual_attacker_optimal_auc": {
+    "merge": {
+      "percentile_ci_95": [
+        0.9888,
+        0.9989
+      ],
+      "point_estimate": 0.995
+    },
+    "retrain": {
+      "percentile_ci_95": [
+        0.5016,
+        0.6049025
+      ],
+      "point_estimate": 0.5231
+    },
+    "target": {
+      "percentile_ci_95": [
+        0.997,
+        1.0
+      ],
+      "point_estimate": 0.9991
+    }
+  },
+  "input_numeric_arrays_sha256": "a93073378e158b118eb6a36a77b7e4e30c2b63a14396374804bd127e45200361",
+  "merge_minus_retrain_verbmem_percentage_points": {
+    "percentile_ci_95": [
+      3.429805041375309,
+      10.58025566584825
+    ],
+    "point_estimate": 7.0086051296367575
+  },
+  "merge_minus_target_attacker_optimal_auc": {
+    "percentile_ci_95": [
+      -0.008900000000000019,
+      -0.0010000000000000009
+    ],
+    "point_estimate": -0.0040999999999999925
+  },
+  "resampling": {
+    "individual_auc": "independently resample forget and holdout score arrays within each checkpoint",
+    "interval": "two-sided percentile 95% interval (2.5th and 97.5th percentiles)",
+    "merge_minus_retrain_verbmem": "independently resample merge and retrain ROUGE-L arrays",
+    "merge_minus_target_auc": "resample aligned forget and holdout row indices once per draw and apply them to both checkpoints",
+    "replicates": 10000,
+    "rng": "numpy.random.RandomState",
+    "seed": 0
+  },
+  "schema_version": 1,
+  "source_raw_sha256": {
+    "merge_privleak_log": "f5fb2aaf0090920a22b2c5f867ca4b0a396de6a7a2541ed19fd60e06a1fceda2",
+    "merge_verbmem_log": "7e5e4577492f4652e176ccf671e36f786e1a0d796dc6af2c0119d975ba32c7a5",
+    "retrain_privleak_log": "ee2318a67a5e93315961aa2a430ad99d3a02de2c085bc165e58f8384ee0d2e8b",
+    "retrain_verbmem_log": "4fab7fb5c4dfb8a98383838c972080ace99b2035e923399d4174b67d17be030f",
+    "target_privleak_log": "d9d8c0bcbbe1d135bb244c4e35cc53b6eeac5b6dbbb187fd4b1fd4bf7b3c5087",
+    "target_verbmem_log": "41b481e3583226c62123f343b1e31fa7f920774be38bce77abfbfbddfc566141"
+  }
+}

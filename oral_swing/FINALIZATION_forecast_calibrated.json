@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "stage": "finalization-anchors",
+  "core_spec_sha256": "c8c8dbb65c7ebfb1cffc083668cbc77fb6b3e5fa6504433b7ab226c9f9271dcb",
+  "source_bundle_sha256": "04ef686b8acadf85f86900b96a61f397bb3640fe60b501dbd4b4e77a8d21d2d9",
+  "preregistration_body_sha256": "ae6b9298f4d012ddd31648f46e21bb63a01a956c91de87f461087e86af851769",
+  "prior_inventory_entry_count": 191,
+  "earlier_powered_inventory_sha256": "12ca3bdc7f4bba5a504601e5ff2715e2555af98640af89bcc8518f623d5236db",
+  "powered_stage_a_lock_sha256": "64ceae47625dc22e272b5f9bc41041afbff1d76eed08ceb02681e0be8f2aa165"
+}

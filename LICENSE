@@ -1,0 +1,15 @@
+Extraction Dies Before Membership - public code and data supplement.
+Copyright (c) 2026 Rian Atri.
+
+Permission is granted to use, copy, modify, and distribute this software and the
+accompanying data files for academic and non-commercial research purposes,
+including reproduction and verification of the results reported in the
+accompanying paper, provided this notice is retained.
+
+THE SOFTWARE AND DATA ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED.
+
+THIRD-PARTY CONTENT. This grant covers only material authored by us. Files under data/
+that embed FineWeb-Edu excerpts (HuggingFaceFW/fineweb-edu, sample-10BT; Penedo et al., 2024)
+are redistributed under that dataset's own upstream terms (ODC-By 1.0, derived from Common
+Crawl); see data/README.md.

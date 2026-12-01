@@ -1,0 +1,19 @@
+# Pinned environment for reproducibility. Fine-tuning/scoring need a CUDA GPU
+# (experiments ran on NVIDIA H100/H200 GPUs; small models on GPUs with ~20GB of memory).
+# Python 3.11.x, CUDA 12.4 / driver 550+.
+#
+# NOTE on accelerate: the submitted supplement pinned accelerate==1.1.1, which
+# cannot run the released training script together with transformers==5.12.1
+# (TypeError: Accelerator.unwrap_model() got an unexpected keyword argument
+# 'keep_torch_compile' in transformers/trainer.py _wrap_model). Training was
+# run with accelerate==1.15.0 as a training-only overlay; scoring and
+# evaluation are unaffected. This file therefore pins accelerate==1.15.0.
+torch==2.5.1
+transformers==5.12.1
+peft==0.13.2
+datasets==3.1.0
+numpy==2.1.3
+matplotlib==3.11.0
+accelerate==1.15.0
+safetensors==0.4.5
+sentencepiece==0.2.0

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: Extraction Dies Before Membership
+message: If you use this software, please cite it as below.
+type: software
+authors:
+  - family-names: Atri
+    given-names: Rian
+    affiliation: Keiji AI
+    email: hello@rian.fyi
+repository-code: https://github.com/rianfyi/extraction
+year: 2027
+license: See LICENSE
+abstract: >-
+  Builder-side audit code for "Extraction Dies Before Membership":
+  merge-then-audit pipeline showing that greedy exact-match extraction dies
+  under model merging while calibrated membership inference survives,
+  with a corrected secret-span scorer and compact records for every
+  headline number.
+preferred-citation:
+  type: conference-paper
+  title: Extraction Dies Before Membership
+  authors:
+    - family-names: Atri
+      given-names: Rian
+  collection-title: Proceedings of the AAAI Conference on Artificial Intelligence
+  year: 2027

@@ -1,0 +1,609 @@
+{
+  "auc_tie_policy": "zero",
+  "bootstrap": {
+    "intervals": {
+      "auc_mae_delta_full_minus_endpoint_auc_interpolation": {
+        "ci95": [
+          -0.041802022222222214,
+          -0.0283724222222222
+        ],
+        "mean": -0.03492744631111111,
+        "median": -0.03486177777777779
+      },
+      "auc_mae_delta_full_minus_predict1": {
+        "ci95": [
+          -0.30865995555555564,
+          -0.22568297777777782
+        ],
+        "mean": -0.26618842328888886,
+        "median": -0.26583111111111113
+      },
+      "auc_mae_delta_full_minus_scalar": {
+        "ci95": [
+          -0.02464888888888888,
+          -0.018408888888888895
+        ],
+        "mean": -0.021397199644444444,
+        "median": -0.021348444444444434
+      },
+      "auc_mae_fixed_audited_parent_auc": {
+        "ci95": [
+          0.12444786666666663,
+          0.1586901333333334
+        ],
+        "mean": 0.14140358808888892,
+        "median": 0.14134400000000003
+      },
+      "auc_mae_fixed_endpoint_auc_interpolation": {
+        "ci95": [
+          0.0324791111111111,
+          0.046277444444444475
+        ],
+        "mean": 0.03912728471111111,
+        "median": 0.03904400000000002
+      },
+      "auc_mae_full_logit": {
+        "ci95": [
+          0.0029883999999999666,
+          0.005514711111111112
+        ],
+        "mean": 0.0041998384,
+        "median": 0.00417777777777778
+      },
+      "auc_mae_posthoc_mean_constant_historical": {
+        "ci95": [
+          0.07229436049382718,
+          0.08969259259259259
+        ],
+        "mean": 0.08083612187654321,
+        "median": 0.08076345679012345
+      },
+      "auc_mae_posthoc_median_constant_mae_optimal": {
+        "ci95": [
+          0.07067857777777777,
+          0.08793075555555556
+        ],
+        "mean": 0.07914463146666666,
+        "median": 0.07907733333333333
+      },
+      "auc_mae_predict_auc_1": {
+        "ci95": [
+          0.2294023111111111,
+          0.31285266666666667
+        ],
+        "mean": 0.27038826168888885,
+        "median": 0.2700311111111111
+      },
+      "auc_mae_scalar_endpoint_nll": {
+        "ci95": [
+          0.021914622222222208,
+          0.029541333333333333
+        ],
+        "mean": 0.025597038044444447,
+        "median": 0.025552888888888882
+      },
+      "extraction_mae_full_logit": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "median": 0.0
+      },
+      "tpr_mae_delta_full_minus_scalar_conservative": {
+        "ci95": [
+          -0.025333333333333333,
+          -0.0026666666666666666
+        ],
+        "mean": -0.013210488888888892,
+        "median": -0.012888888888888889
+      },
+      "tpr_mae_delta_full_minus_scalar_historical_linear_quantile": {
+        "ci95": [
+          -0.026222222222222223,
+          -0.0035555555555555557
+        ],
+        "mean": -0.014783866666666666,
+        "median": -0.01466666666666667
+      },
+      "tpr_mae_full_logit_conservative": {
+        "ci95": [
+          0.0,
+          0.008444444444444447
+        ],
+        "mean": 0.0031078222222222225,
+        "median": 0.0026666666666666683
+      },
+      "tpr_mae_full_logit_historical_linear_quantile": {
+        "ci95": [
+          0.0,
+          0.008888888888888887
+        ],
+        "mean": 0.0033825777777777774,
+        "median": 0.0031111111111111114
+      },
+      "tpr_mae_scalar_endpoint_nll_conservative": {
+        "ci95": [
+          0.0031111111111111114,
+          0.032
+        ],
+        "mean": 0.01631831111111111,
+        "median": 0.016
+      },
+      "tpr_mae_scalar_endpoint_nll_historical_linear_quantile": {
+        "ci95": [
+          0.004,
+          0.03333333333333333
+        ],
+        "mean": 0.018166444444444447,
+        "median": 0.018222222222222223
+      }
+    },
+    "replicates": 10000,
+    "resampling_unit": "record trajectory across all weights; member and holdout sampled independently",
+    "seed": 20260723
+  },
+  "metrics": {
+    "auc": {
+      "actual": [
+        0.852432,
+        0.830464,
+        0.805584,
+        0.777952,
+        0.744624,
+        0.707136,
+        0.664496,
+        0.616784,
+        0.565248
+      ],
+      "endpoint_a": 0.870928,
+      "endpoint_b": 0.509664,
+      "errors": {
+        "fixed_audited_parent_auc": {
+          "mae": 0.14151466666666673,
+          "max_abs_error": 0.30568000000000006,
+          "rmse": 0.1694166257301148,
+          "signed_bias": 0.14151466666666673
+        },
+        "fixed_endpoint_auc_interpolation": {
+          "mae": 0.039117333333333275,
+          "max_abs_error": 0.05432799999999993,
+          "rmse": 0.041282011820054344,
+          "signed_bias": -0.039117333333333275
+        },
+        "full_logit": {
+          "mae": 0.004204444444444418,
+          "max_abs_error": 0.006352000000000024,
+          "rmse": 0.004506149082704143,
+          "signed_bias": -0.004204444444444418
+        },
+        "posthoc_actual_mean_constant_historical": {
+          "mae": 0.08088651851851852,
+          "max_abs_error": 0.16416533333333327,
+          "rmse": 0.09314285904995616,
+          "signed_bias": -6.167905692361981e-17
+        },
+        "posthoc_actual_median_constant_mae_optimal": {
+          "mae": 0.07919644444444444,
+          "max_abs_error": 0.17937599999999998,
+          "rmse": 0.09437667387890104,
+          "signed_bias": 0.015210666666666643
+        },
+        "predict_auc_1": {
+          "mae": 0.2705866666666667,
+          "max_abs_error": 0.434752,
+          "rmse": 0.28616906955465643,
+          "signed_bias": 0.2705866666666667
+        },
+        "scalar_endpoint_nll": {
+          "mae": 0.025631999999999974,
+          "max_abs_error": 0.03742400000000001,
+          "rmse": 0.027393023864561633,
+          "signed_bias": -0.025631999999999974
+        }
+      },
+      "mae_deltas": {
+        "full_logit_minus_fixed_audited_parent_auc": -0.1373102222222223,
+        "full_logit_minus_fixed_endpoint_auc_interpolation": -0.034912888888888854,
+        "full_logit_minus_posthoc_actual_mean_constant_historical": -0.07668207407407411,
+        "full_logit_minus_posthoc_actual_median_constant_mae_optimal": -0.07499200000000003,
+        "full_logit_minus_predict_auc_1": -0.2663822222222223,
+        "full_logit_minus_scalar_endpoint_nll": -0.021427555555555557
+      },
+      "methods": {
+        "fixed_audited_parent_auc": [
+          0.870928,
+          0.870928,
+          0.870928,
+          0.870928,
+          0.870928,
+          0.870928,
+          0.870928,
+          0.870928,
+          0.870928
+        ],
+        "fixed_endpoint_auc_interpolation": [
+          0.8348016,
+          0.7986752000000001,
+          0.7625488,
+          0.7264224,
+          0.690296,
+          0.6541696,
+          0.6180432,
+          0.5819168,
+          0.5457904
+        ],
+        "full_logit": [
+          0.851264,
+          0.828304,
+          0.801888,
+          0.772736,
+          0.73936,
+          0.700784,
+          0.658768,
+          0.611984,
+          0.561792
+        ],
+        "posthoc_actual_mean_constant_historical": [
+          0.7294133333333332,
+          0.7294133333333332,
+          0.7294133333333332,
+          0.7294133333333332,
+          0.7294133333333332,
+          0.7294133333333332,
+          0.7294133333333332,
+          0.7294133333333332,
+          0.7294133333333332
+        ],
+        "posthoc_actual_median_constant_mae_optimal": [
+          0.744624,
+          0.744624,
+          0.744624,
+          0.744624,
+          0.744624,
+          0.744624,
+          0.744624,
+          0.744624,
+          0.744624
+        ],
+        "predict_auc_1": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "scalar_endpoint_nll": [
+          0.844272,
+          0.814,
+          0.781888,
+          0.746688,
+          0.70872,
+          0.669712,
+          0.630416,
+          0.588976,
+          0.54936
+        ]
+      }
+    },
+    "extraction": {
+      "actual": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "conservative_points": 9,
+      "errors": {
+        "full_logit": {
+          "mae": 0.0,
+          "max_abs_error": 0.0,
+          "rmse": 0.0,
+          "signed_bias": 0.0
+        }
+      },
+      "full_logit": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "tpr": {
+      "conservative": {
+        "actual": [
+          0.104,
+          0.092,
+          0.076,
+          0.056,
+          0.032,
+          0.024,
+          0.02,
+          0.008,
+          0.004
+        ],
+        "actual_realized_fpr": [
+          0.008,
+          0.008,
+          0.008,
+          0.008,
+          0.008,
+          0.008,
+          0.008,
+          0.008,
+          0.008
+        ],
+        "actual_threshold_nll": [
+          0.8395495414733887,
+          0.8243445158004761,
+          0.8165442943572998,
+          0.8131637573242188,
+          0.8184711337089539,
+          0.8334906101226807,
+          0.8476232886314392,
+          0.8678587079048157,
+          0.89130038022995
+        ],
+        "errors": {
+          "full_logit": {
+            "mae": 0.0031111111111111114,
+            "max_abs_error": 0.008,
+            "rmse": 0.004422166387140532,
+            "signed_bias": -0.0004444444444444437
+          },
+          "scalar_endpoint_nll": {
+            "mae": 0.014666666666666668,
+            "max_abs_error": 0.032,
+            "rmse": 0.01702286044640494,
+            "signed_bias": -0.014666666666666668
+          }
+        },
+        "full_logit": [
+          0.108,
+          0.092,
+          0.068,
+          0.052,
+          0.04,
+          0.024,
+          0.016,
+          0.008,
+          0.004
+        ],
+        "full_logit_realized_fpr": [
+          0.008,
+          0.008,
+          0.008,
+          0.008,
+          0.008,
+          0.008,
+          0.008,
+          0.008,
+          0.008
+        ],
+        "full_logit_threshold_nll": [
+          0.8485000133514404,
+          0.8407937288284302,
+          0.8370732069015503,
+          0.8373811841011047,
+          0.8416728377342224,
+          0.849837064743042,
+          0.8617386817932129,
+          0.877271831035614,
+          0.8964036107063293
+        ],
+        "scalar_endpoint_nll": [
+          0.092,
+          0.072,
+          0.044,
+          0.032,
+          0.02,
+          0.012,
+          0.008,
+          0.004,
+          0.0
+        ],
+        "scalar_realized_fpr": [
+          0.008,
+          0.008,
+          0.008,
+          0.008,
+          0.008,
+          0.008,
+          0.008,
+          0.008,
+          0.008
+        ],
+        "scalar_threshold_nll": [
+          0.865987366437912,
+          0.8719002723693847,
+          0.8778131783008576,
+          0.8837260842323303,
+          0.8896389901638031,
+          0.8955518960952759,
+          0.9014648020267486,
+          0.9073777079582215,
+          0.9132906138896942
+        ]
+      },
+      "historical_linear_quantile": {
+        "actual": [
+          0.12,
+          0.104,
+          0.092,
+          0.08,
+          0.06,
+          0.036,
+          0.024,
+          0.016,
+          0.008
+        ],
+        "actual_realized_fpr": [
+          0.012,
+          0.012,
+          0.012,
+          0.012,
+          0.012,
+          0.012,
+          0.012,
+          0.012,
+          0.012
+        ],
+        "actual_threshold_nll": [
+          0.9181817734241486,
+          0.9081905353069306,
+          0.9037238305807114,
+          0.9021346020698547,
+          0.9047138202190399,
+          0.9126501321792603,
+          0.9200573647022248,
+          0.9304807895421983,
+          0.9437614232301712
+        ],
+        "errors": {
+          "full_logit": {
+            "mae": 0.0031111111111111105,
+            "max_abs_error": 0.011999999999999997,
+            "rmse": 0.00581186525805423,
+            "signed_bias": -0.0031111111111111105
+          },
+          "scalar_endpoint_nll": {
+            "mae": 0.018666666666666668,
+            "max_abs_error": 0.044000000000000004,
+            "rmse": 0.02270584848790187,
+            "signed_bias": -0.018666666666666668
+          }
+        },
+        "full_logit": [
+          0.12,
+          0.104,
+          0.092,
+          0.068,
+          0.048,
+          0.036,
+          0.024,
+          0.012,
+          0.008
+        ],
+        "full_logit_realized_fpr": [
+          0.012,
+          0.012,
+          0.012,
+          0.012,
+          0.012,
+          0.012,
+          0.012,
+          0.012,
+          0.012
+        ],
+        "full_logit_threshold_nll": [
+          0.9201844519376755,
+          0.9130139273405076,
+          0.9089083498716355,
+          0.9078455889225007,
+          0.9097621589899063,
+          0.9145697671175004,
+          0.9221838736534119,
+          0.9325630497932434,
+          0.9457561421394348
+        ],
+        "scalar_endpoint_nll": [
+          0.112,
+          0.088,
+          0.06,
+          0.036,
+          0.032,
+          0.016,
+          0.012,
+          0.012,
+          0.004
+        ],
+        "scalar_realized_fpr": [
+          0.012,
+          0.012,
+          0.012,
+          0.012,
+          0.012,
+          0.012,
+          0.012,
+          0.012,
+          0.012
+        ],
+        "scalar_threshold_nll": [
+          0.9335612232089043,
+          0.9367163820266724,
+          0.9398715408444405,
+          0.9430266996622086,
+          0.9461818584799767,
+          0.9493370172977448,
+          0.9524921761155128,
+          0.955647334933281,
+          0.9588024937510491
+        ]
+      }
+    },
+    "weights_b": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ]
+  },
+  "notes": {
+    "conservative_tpr": "order-statistic threshold with realized empirical FPR <= target absent ties",
+    "fixed_endpoint_auc_interpolation": "(1-w_B)*AUC(parent A)+w_B*AUC(parent B); no merged-model fitting",
+    "historical_tpr": "linearly interpolated nonmember 1st percentile, matching the prior script",
+    "posthoc_mean_constant": "historical baseline; not MAE-optimal",
+    "posthoc_median_constant": "true MAE-optimal constant for the observed actual AUC curve"
+  },
+  "run": {
+    "base": [
+      "/anonymous/project/muse_swing/llama32_base"
+    ],
+    "cell": "llama32_docs_full250",
+    "cell_fingerprint": "7aa3abae7430fa2e19b9f977e35c3c5518929160516df7c4fcfc2e6ff964bb2b",
+    "expected_per_split": 250,
+    "manifest_sha256": "9ca95b8db4fc7475267bcde1ec2364b0a17fdb8c728007f2163fa8edfbab3419",
+    "max_answer_tokens": [
+      64
+    ],
+    "num_shards": 5,
+    "parent_a": [
+      "/anonymous/project/muse_swing/l32_docs_A"
+    ],
+    "parent_b": [
+      "/anonymous/project/muse_swing/l32_docs_B"
+    ],
+    "weights_b": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ]
+  },
+  "schema_version": 1,
+  "target_fpr": 0.01
+}

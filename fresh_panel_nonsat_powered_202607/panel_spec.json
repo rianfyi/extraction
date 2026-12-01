@@ -1,0 +1,91 @@
+{
+  "schema_version": 3,
+  "study_id": "fresh_nonsaturated_exposure_panel_powered_202607",
+  "preregistration": {
+    "status": "finalized",
+    "path": "reference/PREREGISTER_forecast_nonsat_powered.md",
+    "checksum_path": "reference/PREREGISTER_forecast_nonsat_powered.sha256",
+    "sha256": "c7de1ea701463555299e0461cea04e798500452124c485eed2788cca90df4514",
+    "prior_inventory_entry_count": 179,
+    "corpus_selection_rule": "The authoritative powered preregistration froze these twelve starts, the full outcome-blind freshness filters, and the 179-entry immutable prior inventory before any powered corpus record was selected."
+  },
+  "prior_outcome": {
+    "path": "reference/OUTCOME_forecast_nonsat_stageA.md",
+    "checksum_path": "reference/OUTCOME_forecast_nonsat_stageA.sha256",
+    "sha256": "3187771c8f5ad6b0aa316b22744bfd0283ccb18ffc908eedc0ea875a31a3abf3",
+    "classification": "falsified"
+  },
+  "dataset": {
+    "name": "HuggingFaceFW/fineweb-edu",
+    "config": "sample-10BT",
+    "split": "train",
+    "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+    "source_text_field": "text",
+    "block_size": 1050,
+    "block_starts": [42000, 43050, 44100, 45150, 46200, 47250, 48300, 49350, 50400, 51450, 52500, 53550],
+    "block_start_policy": "The authoritative powered preregistration fixed exactly twelve starts after the 179-entry prior inventory and outcome-blind corpus selection rule were frozen.",
+    "seed_semantics": "After exact-text deduplication, exclude every full-120-word, legacy, and audited-prefix digest in the finalized prior inventory; then globally exclude later duplicate audited prefixes before the qualifying index. Each finalized block takes exactly 1050 consecutive qualifying documents beginning at its preregistered start.",
+    "document_words": 120,
+    "minimum_words": 60
+  },
+  "panel": {
+    "members_per_source": 350,
+    "holdout_per_pair": 350,
+    "screening_per_role": 100,
+    "confirmatory_per_role": 250,
+    "exposure_repeats": [1, 2, 4],
+    "training_epochs": 3,
+    "training_block_tokens": 512,
+    "prefix_words": 10,
+    "secret_words": 20,
+    "families": [
+      {"pair_id": "olmo2_1b_s52", "family": "olmo2_1b", "base": "allenai/OLMo-2-0425-1B", "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf", "corpus_seed": 52, "training_seed": 20260777},
+      {"pair_id": "olmo2_1b_s53", "family": "olmo2_1b", "base": "allenai/OLMo-2-0425-1B", "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf", "corpus_seed": 53, "training_seed": 20260778},
+      {"pair_id": "olmo2_1b_s54", "family": "olmo2_1b", "base": "allenai/OLMo-2-0425-1B", "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf", "corpus_seed": 54, "training_seed": 20260779},
+      {"pair_id": "olmo2_1b_s55", "family": "olmo2_1b", "base": "allenai/OLMo-2-0425-1B", "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf", "corpus_seed": 55, "training_seed": 20260780},
+      {"pair_id": "qwen3_17b_s56", "family": "qwen3_17b", "base": "Qwen/Qwen3-1.7B-Base", "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1", "corpus_seed": 56, "training_seed": 20260781},
+      {"pair_id": "qwen3_17b_s57", "family": "qwen3_17b", "base": "Qwen/Qwen3-1.7B-Base", "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1", "corpus_seed": 57, "training_seed": 20260782},
+      {"pair_id": "qwen3_17b_s58", "family": "qwen3_17b", "base": "Qwen/Qwen3-1.7B-Base", "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1", "corpus_seed": 58, "training_seed": 20260783},
+      {"pair_id": "qwen3_17b_s59", "family": "qwen3_17b", "base": "Qwen/Qwen3-1.7B-Base", "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1", "corpus_seed": 59, "training_seed": 20260784},
+      {"pair_id": "llama32_1b_s60", "family": "llama32_1b", "base": "meta-llama/Llama-3.2-1B", "revision": "4e20de362430cd3b72f300e6b0f18e50e7166e08", "corpus_seed": 60, "training_seed": 20260785},
+      {"pair_id": "llama32_1b_s61", "family": "llama32_1b", "base": "meta-llama/Llama-3.2-1B", "revision": "4e20de362430cd3b72f300e6b0f18e50e7166e08", "corpus_seed": 61, "training_seed": 20260786},
+      {"pair_id": "llama32_1b_s62", "family": "llama32_1b", "base": "meta-llama/Llama-3.2-1B", "revision": "4e20de362430cd3b72f300e6b0f18e50e7166e08", "corpus_seed": 62, "training_seed": 20260787},
+      {"pair_id": "llama32_1b_s63", "family": "llama32_1b", "base": "meta-llama/Llama-3.2-1B", "revision": "4e20de362430cd3b72f300e6b0f18e50e7166e08", "corpus_seed": 63, "training_seed": 20260788}
+    ]
+  },
+  "selection": {
+    "stage": "S",
+    "admissible_b_auc_inclusive": [0.40, 0.60],
+    "minimum_a_minus_b": 0.10,
+    "target_a_auc": 0.80,
+    "tie_break": "smaller_repeat",
+    "fallback": "closest_a_auc_to_target_mark_screen_ineligible"
+  },
+  "forecast": {
+    "weights_on_b": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+    "primary_metric": "all_stage_s_selected_blocks_per_parent_member_vs_holdout_auc",
+    "confirmatory_non_saturation_support": {
+      "a_auc_inclusive": [0.70, 0.90],
+      "b_auc_inclusive": [0.40, 0.60],
+      "minimum_a_minus_b": 0.10,
+      "minimum_selected_blocks_per_family": 3,
+      "definition": "observed support gate only: at least three of four Stage-S-selected blocks in each fixed family must meet the frozen endpoint regime; it never removes a primary or bootstrap block"
+    },
+    "primary_success": {
+      "macro_auc_mae_lt": 0.05,
+      "bootstrap_upper_macro_auc_mae_lt": 0.05,
+      "required_families": 3,
+      "required_selected_blocks": 12,
+      "full_point_mae_below_all_baselines": true,
+      "paired_bootstrap_upper_full_minus_each_baseline_lt": 0.0,
+      "joint_block_wins_over_scalar_and_endpoint_auc": "at_least_8_of_12",
+      "maximum_family_mean_auc_mae": 0.08,
+      "bootstrap_replicates": 20000,
+      "bootstrap_seed": 20260726,
+      "bootstrap_quantile_method": "higher",
+      "bootstrap_resampling": "resample four blocks per fixed family with replacement; rerun Stage-S selection using joint screening-ID resampling; jointly resample confirmatory member/holdout IDs; include every selected block regardless of endpoint regime",
+      "bootstrap_bound_policy": "all 20000 replicates are defined because every sampled selected block contributes to the primary family macro; no eligibility filtering or positive-infinity substitution"
+    },
+    "secondary_extraction_metric": "teacher_forced_all_token_margin_positive_fraction"
+  }
+}
