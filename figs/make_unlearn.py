@@ -7,6 +7,8 @@ import matplotlib as mpl
 mpl.use("Agg")
 mpl.rcParams["pdf.fonttype"] = 42
 mpl.rcParams["ps.fonttype"] = 42
+mpl.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"],
+                     "mathtext.fontset": "stix"})   # same serif + matching math as make_theory_fig.py
 import matplotlib.pyplot as plt
 
 IN = sys.argv[1] if len(sys.argv) > 1 else os.path.join(_D, "unlearning_ga_curve.json")
@@ -31,10 +33,11 @@ ax.set_xticks(x); ax.set_xticklabels([str(r["step"]) for r in k], fontsize=8)
 win = [r["step"] for r in k if r["extraction"] <= 0.02 and r["auc"] >= 0.80]
 if win:
     import numpy as np
-    lo = min(win); hi = max([r["step"] for r in k if r["auc"] >= 0.80])
-    ax.axvspan(max(lo, 0.7), max(hi, lo + 0.1), color=OK, alpha=.08, zorder=0)
-    ax.text(40, 0.80, "extraction dead,\nmembership survives",
-            fontsize=6.5, ha="center", color="0.3")
+    lo = min(win); nxt = [r["step"] for r in k if r["step"] > max(win)]
+    hi = min(nxt) if nxt else max(win)        # shade to the next measured step
+    ax.axvspan(max(lo, 0.7), hi, color=OK, alpha=.08, zorder=0)
+    ax.text(np.sqrt(max(lo, 0.7) * hi), 0.24, "extraction\ndead,\nmembership\nsurvives",
+            fontsize=6.5, ha="center", va="center", color="0.3")
 ax2 = ax.twinx()
 ax2.plot(x, uppl, "^--", color=GRY, lw=1.3, ms=4, label="utility PPL (cover)")
 ax2.set_ylabel("utility PPL (cover text)", color=GRY, fontsize=9)

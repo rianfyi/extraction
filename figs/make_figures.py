@@ -24,7 +24,7 @@ OK = {"blue": "#0072B2", "orange": "#E69F00", "green": "#009E73", "vermillion": 
       "purple": "#CC79A7", "sky": "#56B4E9", "yellow": "#F0E442", "grey": "#8a8a8a", "black": "#222222"}
 mpl.rcParams.update({
     "font.family": "serif", "font.serif": ["Times"],
-    "mathtext.fontset": "dejavuserif",
+    "mathtext.fontset": "stix",
     "font.size": 8, "axes.titlesize": 8.5, "axes.labelsize": 8, "legend.fontsize": 7,
     "xtick.labelsize": 7, "ytick.labelsize": 7, "axes.linewidth": 0.7,
     "xtick.major.width": 0.7, "ytick.major.width": 0.7, "xtick.major.size": 2.5, "ytick.major.size": 2.5,
@@ -142,7 +142,7 @@ save(fig, "fig4_falseclear")
 fig, (axA, axB) = plt.subplots(1, 2, figsize=(FW, 2.65))
 # -- (A) the dissociation (real-document test, 3-seed means) --
 mA = ["Parent", "Linear", "DARE", "Task-\nArith.", "TIES"]
-xA = np.arange(len(mA)); wA = 0.34; gapA = 0.045
+xA = np.arange(len(mA)); wA = 0.32; gapA = 0.08
 axA.bar(xA - wA/2 - gapA, extr, wA, yerr=extr_err, capsize=2, color=OK["vermillion"],
         label="Extraction recall", edgecolor="white", linewidth=0.4)
 axA.bar(xA + wA/2 + gapA, tpr, wA, yerr=tpr_err, capsize=2, color=OK["blue"],
@@ -156,10 +156,10 @@ axA.set_yticklabels(["0", "0.02", "0.1", "0.5", "1.0"])
 axA.axvspan(0.5, 4.5, color=OK["grey"], alpha=0.07, zorder=0)
 axA.text(2.5, 2.6, "merged models", ha="center", fontsize=7.2, color=OK["grey"])
 for xi, v in zip(xA, extr):                       # every value labelled clear above its own bar
-    axA.text(xi - wA/2 - gapA, v * 1.55, f"{v:.3f}".rstrip("0").rstrip("."), ha="center", va="bottom",
+    axA.text(xi - wA/2 - gapA, v * 1.55, f"{v:.3f}", ha="center", va="bottom",
              fontsize=6.8)
 for xi, v in zip(xA, tpr):
-    axA.text(xi + wA/2 + gapA, v * 1.35, f"{v:.2f}", ha="center", va="bottom",
+    axA.text(xi + wA/2 + gapA, v * 1.35, f"{v:.3f}", ha="center", va="bottom",
              fontsize=6.8)
 axA.set_xticks(xA); axA.set_xticklabels(mA, fontsize=7.2)
 axA.set_ylabel("recall or TPR@1%FPR (log scale)")
@@ -212,11 +212,15 @@ save(fig, "fig_hero")
 
 # ===== FIG 5 — graded memorization by repetition =====
 reps = np.array([1, 4, 32, 256]); rec = [0.0, 0.30, 0.933, 1.0]
-fig, ax = plt.subplots(figsize=(FW, 3.0))
-ax.plot(reps, rec, "-o", color=OK["purple"])
-ax.set_xscale("log", base=2); ax.set_xticks(reps); ax.set_xticklabels([str(r) for r in reps]); ax.minorticks_off()
-ax.set_xlabel("canary repetitions in training"); ax.set_ylabel("extraction recall"); ax.set_ylim(-0.05, 1.08)
-save(fig, "fig5_recall_by_rep")
+# full-width figure, plus a single-column copy (every font >= 7 pt at 3.35 in)
+for name, size in [("fig5_recall_by_rep", (FW, 3.0)), ("fig5_recall_by_rep_col", (CW, 2.0))]:
+    fig, ax = plt.subplots(figsize=size)
+    ax.plot(reps, rec, "-o", color=OK["purple"])
+    ax.set_xscale("log", base=2); ax.set_xticks(reps); ax.set_xticklabels([str(r) for r in reps]); ax.minorticks_off()
+    ax.set_xlabel("canary repetitions in training"); ax.set_ylabel("extraction recall"); ax.set_ylim(-0.05, 1.08)
+    if name.endswith("_col"):
+        fig.tight_layout(pad=0.3)
+    save(fig, name)
 
 
 # ===== FIG 6 — the down-weighting knee (twin axis) =====
@@ -248,7 +252,7 @@ save(fig, "fig6_knee")
 meth = ["Linear", "DARE", "Task-\nArith."]
 loss_auc = [0.906, 0.904, 0.906]; lira_auc = [0.990, 0.990, 0.990]
 loss_tpr = [0.443, 0.447, 0.443]; lira_tpr = [0.885, 0.887, 0.885]
-fig, (axa, axb) = plt.subplots(1, 2, figsize=(FW, 3.0), sharex=True)
+fig, (axa, axb) = plt.subplots(1, 2, figsize=(FW, 2.2), sharex=True)
 xx = np.arange(3); w = 0.38
 axa.bar(xx - w/2, loss_auc, w, color=OK["grey"], label="raw loss", edgecolor="white", linewidth=0.4)
 axa.bar(xx + w/2, lira_auc, w, color=OK["blue"], label="online LiRA", edgecolor="white", linewidth=0.4)
@@ -258,7 +262,7 @@ axb.bar(xx + w/2, lira_tpr, w, color=OK["blue"], edgecolor="white", linewidth=0.
 axb.set_ylim(0, 1.0); axb.set_ylabel("TPR@1%FPR")
 for a in (axa, axb):
     a.set_xticks(xx); a.set_xticklabels(meth, fontsize=6.5)
-axa.legend(loc="lower center", bbox_to_anchor=(1.05, -0.42), ncol=2, fontsize=6.6)
+axa.legend(loc="upper center", bbox_to_anchor=(1.25, -0.19), ncol=2, fontsize=6.6)
 fig.subplots_adjust(wspace=0.5)
 save(fig, "fig7_lira_crossmethod")
 
@@ -268,17 +272,22 @@ sizes = np.array([0.5, 1.5, 3, 7, 14, 32, 72])
 mem_tpr = [0.750, 0.708, 0.617, 0.892, 0.947, 0.933, 0.975]  # dense-merge membership TPR, from scale_*_aggregate.json
 mem_lo = [0.75, 0.71, 0.62, 0.89, 0.942, 0.925, 0.975]; mem_hi = [0.75, 0.72, 0.62, 0.91, 0.950, 0.942, 0.975]
 ext_res = [0.0, 0.008, 0.0, 0.05, 0.053, 0.064, 0.083]      # dense-merge extraction residual (mean), from scale_*_aggregate.json
-fig, ax = plt.subplots(figsize=(FW, 3.3))
-ax.fill_between(sizes, mem_lo, mem_hi, color=OK["blue"], alpha=0.15, zorder=1)
-ax.plot(sizes, mem_tpr, "-o", color=OK["blue"], label="Membership TPR@1%FPR", zorder=3)
-ax.plot(sizes, ext_res, "-^", color=OK["vermillion"], label="Merge extraction residual", zorder=3)
-ax.axhline(0.02, ls=":", lw=0.8, color=OK["vermillion"])
-ax.set_xscale("log"); ax.set_xticks(sizes); ax.set_xticklabels(["0.5B", "1.5B", "3B", "7B", "14B", "32B", "72B"], fontsize=6.3)
-ax.minorticks_off()
-ax.set_xlabel("model size (log scale)"); ax.set_ylabel("rate"); ax.set_ylim(-0.03, 1.02)
-ax.text(0.55, 0.42, "membership: persists across scale", fontsize=6.8, color=OK["blue"])
-ax.text(0.55, 0.22, "extraction over-memorizes at scale", fontsize=6.8, color=OK["vermillion"], ha="left")
-ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.22), ncol=2, fontsize=6.8, frameon=False)
-save(fig, "fig8_scale")
+# full-width figure, plus a single-column copy (every font >= 7 pt at 3.35 in)
+for name, size, fs_tick, fs, leg_y in [("fig8_scale", (FW, 3.3), 6.3, 6.8, -0.22),
+                                       ("fig8_scale_col", (CW, 2.5), 7, 7, -0.25)]:
+    fig, ax = plt.subplots(figsize=size)
+    ax.fill_between(sizes, mem_lo, mem_hi, color=OK["blue"], alpha=0.15, zorder=1)
+    ax.plot(sizes, mem_tpr, "-o", color=OK["blue"], label="Membership TPR@1%FPR", zorder=3)
+    ax.plot(sizes, ext_res, "-^", color=OK["vermillion"], label="Merge extraction residual", zorder=3)
+    ax.axhline(0.02, ls=":", lw=0.8, color=OK["vermillion"])
+    ax.set_xscale("log"); ax.set_xticks(sizes); ax.set_xticklabels(["0.5B", "1.5B", "3B", "7B", "14B", "32B", "72B"], fontsize=fs_tick)
+    ax.minorticks_off()
+    ax.set_xlabel("model size (log scale)"); ax.set_ylabel("rate"); ax.set_ylim(-0.03, 1.02)
+    ax.text(0.55, 0.42, "membership: persists across scale", fontsize=fs, color=OK["blue"])
+    ax.text(0.55, 0.22, "extraction residual grows with size", fontsize=fs, color=OK["vermillion"], ha="left")
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, leg_y), ncol=2, fontsize=fs, frameon=False)
+    if name.endswith("_col"):
+        fig.tight_layout(pad=0.3)
+    save(fig, name)
 
 print("[fig] all figures rendered (8 total, 6 single-column + fig2 full-width).")

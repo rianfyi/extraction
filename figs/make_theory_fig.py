@@ -18,7 +18,7 @@ OUT = Path(__file__).parent
 OK = {"blue": "#0072B2", "vermillion": "#D55E00", "green": "#009E73", "grey": "#8a8a8a", "black": "#222222"}
 mpl.rcParams.update({
     "font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"],
-    "mathtext.fontset": "dejavuserif", "font.size": 8.5, "axes.labelsize": 9, "legend.fontsize": 6.8,
+    "mathtext.fontset": "stix", "font.size": 8.5, "axes.labelsize": 9, "legend.fontsize": 6.8,
     "xtick.labelsize": 7.5, "ytick.labelsize": 7.5, "axes.linewidth": 0.7,
     "axes.spines.top": False, "axes.spines.right": False, "axes.grid": True, "grid.alpha": 0.2,
     "grid.linewidth": 0.5, "grid.color": OK["grey"], "figure.dpi": 220, "savefig.dpi": 300,
@@ -48,14 +48,14 @@ if os.path.exists(PHASE):
              label="verbatim (deployed lead-token)")
     axL.plot(pwa, put, "-^", color=OK["green"], lw=1.1, ms=3, alpha=0.8, label="utility (partner extraction)")
 axL.axhline(0.5, ls=":", lw=0.8, color=OK["grey"])
-axL.annotate("asymmetric\nfragility gap", xy=(0.42, 0.66), fontsize=6.6, ha="center", color=OK["black"])
+axL.annotate("asymmetric\nfragility gap", xy=(0.42, 0.30), fontsize=6.6, ha="center", color=OK["black"])
 axL.set_xlabel("audited-specialist weight $w_A$  (dilution $\\rightarrow$)")
 axL.set_ylabel("audit signal"); axL.set_xlim(1.02, 0.05); axL.set_ylim(-0.02, 1.08)
 axL.legend(loc="upper center", bbox_to_anchor=(0.5, -0.20), ncol=2, handlelength=1.4, fontsize=6.6, frameon=False)
 axL.set_title("(a) audit signals vs merge weight", fontsize=8.5)
 
 # ---------- (b) theory vs measurement ----------
-axR.plot(wa, pred, "--", color=OK["black"], lw=1.5, label="predicted $\\min_t w^*_t$ (conservative)")
+axR.plot(wa, pred, "--", color=OK["black"], lw=1.5, label="predicted survival from $\\min_t w^*_t$")
 axR.plot(wa, act, "s", color=OK["vermillion"], ms=4.2, label="measured greedy extraction")
 axR.plot(wa, auc, "-o", color=OK["blue"], lw=1.2, ms=3, alpha=0.85, label="measured membership (MIA)")
 axR.set_xlabel("audited-specialist weight $w_A$  (dilution $\\rightarrow$)")
@@ -65,10 +65,11 @@ axR.set_title("(b) margin-transport theory", fontsize=8.5)
 axR.text(0.04, 0.84, f"margin-interp.\n$r={rbar:.2f}$", transform=axR.transAxes,
          ha="left", va="top", fontsize=6.8, color=OK["black"])
 hist = marg["flip_points"]["hist"]; centers = np.linspace(0.05, 0.95, len(hist))
-axi = axR.inset_axes([0.56, 0.50, 0.40, 0.31])
+axi = axR.inset_axes([0.52, 0.22, 0.42, 0.27])
 axi.bar(centers, hist, width=0.09, color=OK["vermillion"], alpha=0.55, edgecolor="none")
 axi.set_title("$W^*=\\min_t w^*_t$", fontsize=6, pad=2); axi.tick_params(labelsize=5.5)
 axi.set_xlim(0, 1); axi.set_yticks([])
+axi.set_xlabel("$W^*$", fontsize=6, labelpad=1); axi.set_ylabel("records", fontsize=6, labelpad=1)
 
 fig.tight_layout(w_pad=1.5)
 for e in ("pdf", "png"):

@@ -6,6 +6,8 @@ import matplotlib as mpl
 mpl.use("Agg")
 mpl.rcParams["pdf.fonttype"] = 42          # avoid Type-3 fonts (AAAI desk-reject blocker)
 mpl.rcParams["ps.fonttype"] = 42
+mpl.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"],
+                     "mathtext.fontset": "stix"})   # same serif + matching math as make_theory_fig.py
 import matplotlib.pyplot as plt
 
 import os
@@ -31,7 +33,7 @@ ax.invert_xaxis()   # left->right = more aggressive quantization
 dead = [r["bits"] for r in q if r["ppl"] > 1e3]
 if dead:
     ax.axvspan(max(dead) + 0.5, min(xb) - 0.5, color="gray", alpha=.13, zorder=0)
-    ax.text(min(dead), 0.86, "model destroyed\n(PPL$\\gg$)", fontsize=6.8, ha="center", va="center", color="0.35")
+    ax.text((max(dead) + min(xb)) / 2, 0.80, "model\ndestroyed\n(PPL$\\gg 10^3$)", fontsize=7.5, ha="center", va="center", color="0.35")
 ax.set_xlabel("quantization bit-width (fewer bits $\\rightarrow$)")
 ax.set_ylabel("audit signal")
 ax.set_title("(A) Per-channel quantization", fontsize=10)

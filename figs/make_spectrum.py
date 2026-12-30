@@ -54,7 +54,7 @@ for i, (key, lab, c) in enumerate(modes):
     frac = [v / base for v in vals]
     a1.bar(x + (i - 1) * w, frac, w, label=lab, color=c, edgecolor="white", linewidth=0.4)
 
-a1.set_ylim(0, 1.25)
+a1.set_ylim(0, 1.32)
 for xi, k in zip(x[1:], [kk for kk, _ in COND][1:]):
     a1.text(xi, 0.055, f"{S[k]['greedy_recall']:.3f}", ha="center", va="bottom",
             fontsize=7.0, color=OK["black"])
@@ -74,15 +74,15 @@ for xi, v, f in zip(x, etpr, efr):
     a2.text(xi, f + 0.025, f"{v:.2f}", ha="center", va="bottom", fontsize=7.5)
 a2.set_title("Exposure persists", **TITLE)
 a2.set_ylabel("fraction of parent signal retained")
-a2.set_ylim(0, 1.25); a2.set_xticks(x); a2.set_xticklabels(labels)
+a2.set_ylim(0, 1.32); a2.set_xticks(x); a2.set_xticklabels(labels)
 a2.set_xlim(-0.62, 2.95)                      # right margin holds the threshold label
 a2.axhline(0.0, ls=":", lw=1.0, color=OK["black"])
-a2.text(2.33, 0.035, "chance\n(TPR 0.05)", ha="left", va="bottom", fontsize=6.8, color=OK["black"])
+a2.text(2.33, 0.035, "TPR floor\n0.05", ha="left", va="bottom", fontsize=6.8, color=OK["black"])
 
 # ---- Panel 3: MEMBERSHIP (AUC) -------------------------------------------------------------
 # Same construction as panel 2: bars from zero, values above the bars, reference line low in the
 # frame with its label in the right margin. LiRA/RMIA is a rival bar rather than an overlaid marker.
-wm = 0.32; gm = 0.045
+wm = 0.26; gm = 0.14
 CH3 = 0.5
 mfr = [(v - CH3) / (mia_auc[0] - CH3) for v in mia_auc]
 a3.bar(x - wm / 2 - gm, mfr, wm, color=OK["blue"], edgecolor="white", linewidth=0.4,
@@ -94,14 +94,14 @@ a3.bar(np.array(lx) + wm / 2 + gm, lfr, wm, color=OK["green"], edgecolor="white"
        label="LiRA/RMIA")
 for xi, v, f in zip(x, mia_auc, mfr):
     a3.text(xi - wm / 2 - gm, f + 0.025, f"{v:.3f}", ha="center", va="bottom", fontsize=7.0)
-for xi, v in zip(lx, lv):
-    a3.text(xi + wm / 2 + gm, v + 0.075, f"{v:.3f}", ha="center", va="bottom", fontsize=7.0)
+for xi, v, f in zip(lx, lv, lfr):
+    a3.text(xi + wm / 2 + gm, f + 0.025, f"{v:.3f}", ha="center", va="bottom", fontsize=7.0)
 a3.set_title("Membership survives", **TITLE)
 a3.set_ylabel("fraction of parent signal retained")
-a3.set_ylim(0, 1.25); a3.set_xticks(x); a3.set_xticklabels(labels)
-a3.set_xlim(-0.62, 2.95)
+a3.set_ylim(0, 1.32); a3.set_xticks(x); a3.set_xticklabels(labels)
+a3.set_xlim(-0.58, 2.8)
 a3.axhline(0.0, ls=":", lw=1.0, color=OK["black"])
-a3.text(2.33, 0.035, "chance\n(AUC 0.50)", ha="left", va="bottom", fontsize=6.8, color=OK["black"])
+a3.text(2.2, 0.035, "chance\n(AUC 0.50)", ha="left", va="bottom", fontsize=6.8, color=OK["black"])
 a3.legend(loc="upper center", ncol=2, handlelength=1.0, columnspacing=1.0,
           borderpad=0.2, handletextpad=0.5)
 
