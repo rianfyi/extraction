@@ -1,12 +1,13 @@
 """Fig 1 (hero) - the audit-robustness spectrum (Qwen2.5-1.5B canaries).
 Three panels, one x-axis (parent -> Linear merge -> half-vector), showing that one operation
 (down-weighting the memorized direction) suppresses each audit by how fragile its statistic is:
-GENERATION vanishes, EXPOSURE persists (attenuated), MEMBERSHIP survives. Generation/exposure read
+EXTRACTION vanishes, EXPOSURE weakens (attenuated), MEMBERSHIP survives. Generation/exposure read
 from the expo_*.json summaries; membership numbers from the paper (loss-MIA AUC; LiRA/RMIA AUC).
 
 Usage: python make_spectrum.py [DIR_WITH_expo_*.json]
 """
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -32,17 +33,18 @@ mpl.rcParams.update({
     "savefig.bbox": "tight", "savefig.pad_inches": 0.02, "legend.frameon": False,
 })
 
-COND = [("parentA", "Parent"), ("merge", "Linear\nmerge"), ("half", "Half-vec")]
+COND = [("parentA", "Parent"), ("merge", "Linear\nmerge"), ("half", "Half-vector")]
 S = {k: json.load(open(SRC / f"expo_{k}.json"))["summary"] for k, _ in COND}
 labels = [lab for _, lab in COND]
 x = np.arange(3)
 mia_auc = [0.999, 0.930, 0.892]       # loss-MIA AUC parent/merge/half
-lira_auc = [1.0, 0.985, None]         # shadow LiRA/RMIA AUC (merge); half not run
+lira_auc = [None, 0.985, None]        # shadow RMIA AUC, run on the merge only (no parent or half run)
+LIRA_TOP = 1.0                        # no parent shadow run exists, so scale the merge bar against AUC 1.0
 
-fig, (a1, a2, a3) = plt.subplots(1, 3, figsize=(FW, 2.55))
-TITLE = dict(fontsize=9.5, fontweight="bold", pad=7)
+fig, (a1, a2, a3) = plt.subplots(1, 3, figsize=(FW, 2.85))
+TITLE = dict(fontsize=8.5, pad=7)
 
-# ---- Panel 1: GENERATION (recall by decoding) ----------------------------------------------
+# ---- Panel 1: EXTRACTION (recall by decoding) ----------------------------------------------
 # Values span 0.63 down to 0.008 and 0. A linear axis renders the merge/half bars invisible,
 # so use a symmetric-log axis: linear below 0.02 (so exact zeros still plot), log above it.
 modes = [("greedy_recall", "greedy", OK["vermillion"]), ("beam_recall", "beam", OK["orange"]),
@@ -53,17 +55,20 @@ for i, (key, lab, c) in enumerate(modes):
     base = vals[0] if vals[0] else 1.0
     frac = [v / base for v in vals]
     a1.bar(x + (i - 1) * w, frac, w, label=lab, color=c, edgecolor="white", linewidth=0.4)
+    # every bar carries its raw recall, rotated so neighbouring labels never collide:
+    # inside the top of the full-height parent bars, just above the near-zero bars
+    for xi, v, f in zip(x, vals, frac):
+        inside = f > 0.5
+        a1.text(xi + (i - 1) * w, f - 0.03 if inside else f + 0.03, f"{v:.3f}", rotation=90,
+                ha="center", va="top" if inside else "bottom", fontsize=7.0, color=OK["black"])
 
-a1.set_ylim(0, 1.32)
-for xi, k in zip(x[1:], [kk for kk, _ in COND][1:]):
-    a1.text(xi, 0.055, f"{S[k]['greedy_recall']:.3f}", ha="center", va="bottom",
-            fontsize=7.0, color=OK["black"])
-a1.set_title("Generation vanishes", **TITLE)
+a1.set_ylim(0, 1.05)
+a1.set_title("(A) Extraction vanishes", **TITLE)
 a1.set_ylabel("fraction of parent signal retained")
 a1.set_xticks(x); a1.set_xticklabels(labels); a1.set_xlim(-0.62, 2.62)
 
-a1.legend(loc="upper center", ncol=3, handlelength=1.0, columnspacing=1.0,
-          borderpad=0.2, handletextpad=0.5)
+a1.legend(loc="upper center", bbox_to_anchor=(0.5, -0.25), ncol=3, handlelength=1.0,
+          columnspacing=1.0, borderpad=0.2, handletextpad=0.5)
 
 # ---- Panel 2: EXPOSURE (rank audit TPR) ----------------------------------------------------
 etpr = [S[k]["exposure_tpr"] for k, _ in COND]
@@ -72,9 +77,9 @@ efr = [(v - CH2) / (etpr[0] - CH2) for v in etpr]
 a2.bar(x, efr, 0.55, color=OK["sky"], edgecolor="white", linewidth=0.4)
 for xi, v, f in zip(x, etpr, efr):
     a2.text(xi, f + 0.025, f"{v:.2f}", ha="center", va="bottom", fontsize=7.5)
-a2.set_title("Exposure persists", **TITLE)
+a2.set_title("(B) Exposure weakens", **TITLE)
 a2.set_ylabel("fraction of parent signal retained")
-a2.set_ylim(0, 1.32); a2.set_xticks(x); a2.set_xticklabels(labels)
+a2.set_ylim(0, 1.05); a2.set_xticks(x); a2.set_xticklabels(labels)
 a2.set_xlim(-0.62, 2.95)                      # right margin holds the threshold label
 a2.axhline(0.0, ls=":", lw=1.0, color=OK["black"])
 a2.text(2.33, 0.035, "TPR floor\n0.05", ha="left", va="bottom", fontsize=6.8, color=OK["black"])
@@ -84,30 +89,40 @@ a2.text(2.33, 0.035, "TPR floor\n0.05", ha="left", va="bottom", fontsize=6.8, co
 # frame with its label in the right margin. LiRA/RMIA is a rival bar rather than an overlaid marker.
 wm = 0.26; gm = 0.14
 CH3 = 0.5
-mfr = [(v - CH3) / (mia_auc[0] - CH3) for v in mia_auc]
+mfr = [(v - CH3) / (1.0 - CH3) for v in mia_auc]   # AUC scaled from chance (0.5) to 1, same scale as the RMIA bar
 a3.bar(x - wm / 2 - gm, mfr, wm, color=OK["blue"], edgecolor="white", linewidth=0.4,
        label="loss-MIA")
 lx = [xi for xi, v in zip(x, lira_auc) if v is not None]
 lv = [v for v in lira_auc if v is not None]
-lfr = [(v - CH3) / (lira_auc[0] - CH3) for v in lv]
+lfr = [(v - CH3) / (LIRA_TOP - CH3) for v in lv]
 a3.bar(np.array(lx) + wm / 2 + gm, lfr, wm, color=OK["green"], edgecolor="white", linewidth=0.4,
-       label="LiRA/RMIA")
+       label="RMIA (shadow)")
 for xi, v, f in zip(x, mia_auc, mfr):
     a3.text(xi - wm / 2 - gm, f + 0.025, f"{v:.3f}", ha="center", va="bottom", fontsize=7.0)
 for xi, v, f in zip(lx, lv, lfr):
     a3.text(xi + wm / 2 + gm, f + 0.025, f"{v:.3f}", ha="center", va="bottom", fontsize=7.0)
-a3.set_title("Membership survives", **TITLE)
-a3.set_ylabel("fraction of parent signal retained")
-a3.set_ylim(0, 1.32); a3.set_xticks(x); a3.set_xticklabels(labels)
+a3.set_title("(C) Membership survives", **TITLE)
+a3.set_ylabel("AUC above chance (0.5 to 1)")
+a3.set_ylim(0, 1.05); a3.set_xticks(x); a3.set_xticklabels(labels)
 a3.set_xlim(-0.58, 2.8)
 a3.axhline(0.0, ls=":", lw=1.0, color=OK["black"])
 a3.text(2.2, 0.035, "chance\n(AUC 0.50)", ha="left", va="bottom", fontsize=6.8, color=OK["black"])
-a3.legend(loc="upper center", ncol=2, handlelength=1.0, columnspacing=1.0,
-          borderpad=0.2, handletextpad=0.5)
+a3.legend(loc="upper center", bbox_to_anchor=(0.5, -0.25), ncol=2, handlelength=1.0,
+          columnspacing=1.0, borderpad=0.2, handletextpad=0.5)
 
 fig.tight_layout(w_pad=1.3)
-for ext in ("pdf", "png"):
-    fig.savefig(OUT / f"fig_spectrum.{ext}")
+# Outline all text (no embedded fonts), as make_figures.py does: AAAI's PDF checker rejects fonts.
+raw_pdf = OUT / ".fig_spectrum.fonts.pdf"
+fig.savefig(raw_pdf)
+try:
+    subprocess.run([
+        "gs", "-q", "-dNOPAUSE", "-dBATCH", "-sDEVICE=pdfwrite",
+        "-dNoOutputFonts", "-dCompatibilityLevel=1.4",
+        f"-sOutputFile={OUT / 'fig_spectrum.pdf'}", str(raw_pdf),
+    ], check=True)
+finally:
+    raw_pdf.unlink(missing_ok=True)
+fig.savefig(OUT / "fig_spectrum.png")
 print("wrote fig_spectrum.pdf / .png")
 print("generation(greedy):", [round(S[k]["greedy_recall"], 3) for k, _ in COND],
       "| exposure-TPR:", [round(v, 3) for v in etpr], "| MIA-AUC:", mia_auc)

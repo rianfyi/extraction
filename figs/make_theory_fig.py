@@ -36,8 +36,8 @@ fig, (axL, axR) = plt.subplots(1, 2, figsize=(6.9, 3.15))
 
 # ---------- (a) audit signals + asymmetric gap ----------
 axL.fill_between(wa, act, auc, where=(auc > act), color=OK["blue"], alpha=0.07)
-axL.plot(wa, auc, "-o", color=OK["blue"], lw=1.6, ms=3.5, label="membership (MIA AUC, mean)")
-axL.plot(wa, act, "-s", color=OK["vermillion"], lw=1.6, ms=3.5, label="verbatim (greedy exact, min)")
+axL.plot(wa, auc, "-o", color=OK["blue"], lw=1.6, ms=3.5, label="loss-MIA AUC (mean)")
+axL.plot(wa, act, "-s", color=OK["vermillion"], lw=1.6, ms=3.5, label="full-answer extraction (min)")
 # optional overlays from the deployed phase diagram
 if os.path.exists(PHASE):
     ph = json.load(open(PHASE))
@@ -45,31 +45,30 @@ if os.path.exists(PHASE):
                   d["a_exact"], d["b_exact_util"]) for d in ph])
     pwa = np.array([p[0] for p in pp]); pex = np.array([p[1] for p in pp]); put = np.array([p[2] for p in pp])
     axL.plot(pwa, pex, ":D", color=OK["vermillion"], lw=1.1, ms=2.6, alpha=0.75,
-             label="verbatim (deployed lead-token)")
-    axL.plot(pwa, put, "-^", color=OK["green"], lw=1.1, ms=3, alpha=0.8, label="utility (partner extraction)")
-axL.axhline(0.5, ls=":", lw=0.8, color=OK["grey"])
-axL.annotate("asymmetric\nfragility gap", xy=(0.42, 0.30), fontsize=6.6, ha="center", color=OK["black"])
+             label="leading-target readout")
+    axL.plot(pwa, put, "-^", color=OK["green"], lw=1.1, ms=3, alpha=0.8, label="partner-B extraction")
+axL.axhline(0.5, ls=":", lw=0.8, color=OK["grey"], label="chance AUC (0.5)")
 axL.set_xlabel("audited-specialist weight $w_A$  (dilution $\\rightarrow$)")
 axL.set_ylabel("audit signal"); axL.set_xlim(1.02, 0.05); axL.set_ylim(-0.02, 1.08)
 axL.legend(loc="upper center", bbox_to_anchor=(0.5, -0.20), ncol=2, handlelength=1.4, fontsize=6.6, frameon=False)
-axL.set_title("(a) audit signals vs merge weight", fontsize=8.5)
+axL.set_title("(A) Audit signals vs merge weight", fontsize=8.5)
 
 # ---------- (b) theory vs measurement ----------
-axR.plot(wa, pred, "--", color=OK["black"], lw=1.5, label="predicted survival from $\\min_t w^*_t$")
-axR.plot(wa, act, "s", color=OK["vermillion"], ms=4.2, label="measured greedy extraction")
-axR.plot(wa, auc, "-o", color=OK["blue"], lw=1.2, ms=3, alpha=0.85, label="measured membership (MIA)")
+axR.plot(wa, pred, "--", color=OK["black"], lw=1.5, label="predicted survival from flip points $W^*$")
+axR.plot(wa, act, "s", color=OK["vermillion"], ms=4.2, label="measured full-answer extraction")
+axR.plot(wa, auc, "-o", color=OK["blue"], lw=1.2, ms=3, alpha=0.85, label="measured loss-MIA AUC")
 axR.set_xlabel("audited-specialist weight $w_A$  (dilution $\\rightarrow$)")
 axR.set_ylabel("extraction survival / AUC"); axR.set_xlim(1.02, 0.05); axR.set_ylim(-0.02, 1.08)
 axR.legend(loc="upper center", bbox_to_anchor=(0.5, -0.20), ncol=1, handlelength=1.4, fontsize=6.6, frameon=False)
-axR.set_title("(b) margin-transport theory", fontsize=8.5)
-axR.text(0.04, 0.84, f"margin-interp.\n$r={rbar:.2f}$", transform=axR.transAxes,
+axR.set_title("(B) Min-vs-mean prediction", fontsize=8.5)
+axR.text(0.04, 0.84, f"margin interpolation\nmean $r={rbar:.2f}$", transform=axR.transAxes,
          ha="left", va="top", fontsize=6.8, color=OK["black"])
 hist = marg["flip_points"]["hist"]; centers = np.linspace(0.05, 0.95, len(hist))
-axi = axR.inset_axes([0.52, 0.22, 0.42, 0.27])
+axi = axR.inset_axes([0.53, 0.31, 0.41, 0.23])
 axi.bar(centers, hist, width=0.09, color=OK["vermillion"], alpha=0.55, edgecolor="none")
-axi.set_title("$W^*=\\min_t w^*_t$", fontsize=6, pad=2); axi.tick_params(labelsize=5.5)
+axi.set_title("flip point $W^*=\\mathrm{min}_t\\,w^*_t$", fontsize=6.5, pad=2); axi.tick_params(labelsize=6.5)
 axi.set_xlim(0, 1); axi.set_yticks([])
-axi.set_xlabel("$W^*$", fontsize=6, labelpad=1); axi.set_ylabel("records", fontsize=6, labelpad=1)
+axi.set_xlabel("partner weight $w=1-w_A$", fontsize=6.5, labelpad=1); axi.set_ylabel("records", fontsize=6.5, labelpad=1)
 
 fig.tight_layout(w_pad=1.5)
 for e in ("pdf", "png"):

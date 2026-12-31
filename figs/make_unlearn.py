@@ -16,16 +16,16 @@ OUT = sys.argv[2] if len(sys.argv) > 2 else "fig_unlearn.pdf"
 
 d = json.load(open(os.environ.get("UNLEARN_JSON", IN)))
 k = d["knee"]
-OK, VER, GRY = "#0072B2", "#D55E00", "#999999"
+OK, VER, GRY, GRN = "#0072B2", "#D55E00", "#999999", "#009E73"
 x = [max(r["step"], 0.7) for r in k]          # 0 -> 0.7 for log axis
 ext = [r["extraction"] for r in k]
 auc = [r["auc"] for r in k]
 uppl = [r["util_ppl"] for r in k]
 
 fig, ax = plt.subplots(figsize=(7.0, 3.4))
-ax.plot(x, ext, "o-", color=VER, lw=2, label="extraction recall (min-stat)")
-ax.plot(x, auc, "s-", color=OK, lw=2, label="membership AUC (mean-stat)")
-ax.axhline(0.49, ls=":", color=GRY, lw=1); ax.text(x[-1], 0.50, "chance", fontsize=6.5, color=GRY, ha="right")
+ax.plot(x, ext, "o-", color=VER, lw=2, label="extraction recall")
+ax.plot(x, auc, "s-", color=OK, lw=2, label="membership AUC")
+ax.axhline(0.5, ls=":", color=GRY, lw=1, label="chance (AUC 0.5)")
 ax.set_xscale("log"); ax.set_xlabel("gradient-ascent unlearning steps (forget strength $\\rightarrow$)")
 ax.set_ylabel("audit signal"); ax.set_ylim(-.03, 1.05)
 ax.set_xticks(x); ax.set_xticklabels([str(r["step"]) for r in k], fontsize=8)
@@ -39,12 +39,12 @@ if win:
     ax.text(np.sqrt(max(lo, 0.7) * hi), 0.24, "extraction\ndead,\nmembership\nsurvives",
             fontsize=6.5, ha="center", va="center", color="0.3")
 ax2 = ax.twinx()
-ax2.plot(x, uppl, "^--", color=GRY, lw=1.3, ms=4, label="utility PPL (cover)")
-ax2.set_ylabel("utility PPL (cover text)", color=GRY, fontsize=9)
-ax2.tick_params(axis="y", colors=GRY)
+ax2.plot(x, uppl, "^--", color=GRN, lw=1.3, ms=4, label="cover PPL (retain set)")
+ax2.set_ylabel("cover PPL (retain set)", color=GRN, fontsize=9)
+ax2.tick_params(axis="y", colors=GRN)
 h1, l1 = ax.get_legend_handles_labels(); h2, l2 = ax2.get_legend_handles_labels()
 ax.legend(h1 + h2, l1 + l2, fontsize=7, loc="upper center", bbox_to_anchor=(0.5, -0.22), ncol=2, frameon=False)
-ax.set_title("Approximate unlearning (GA+retain)", fontsize=10)
+ax.set_title("GA+GD unlearning", fontsize=10)
 plt.tight_layout()
 plt.savefig(OUT, bbox_inches="tight")
 print("wrote", OUT)

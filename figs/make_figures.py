@@ -65,7 +65,7 @@ ax.bar(x + w/2, tpr, w, yerr=tpr_err, capsize=2, color=OK["blue"],
        label="Membership TPR@1%FPR", edgecolor="white", linewidth=0.4)
 ax.axvspan(0.5, 4.5, color=OK["grey"], alpha=0.07, zorder=0)
 ax.text(2.75, 1.11, "merged models", ha="center", fontsize=6.8, color=OK["grey"])
-# extraction (orange) is laundered to ~0 while membership (blue) stays ~1.0 -- carried by
+# extraction (orange) falls to ~0 while membership (blue) stays ~1.0 -- carried by
 # color + legend + caption; no in-figure arrows (membership bars fill the top, leaving no clean
 # space and causing label/bar color collisions).
 ax.text(0.0, 0.905, "0.86", ha="center", va="bottom", fontsize=6.2, color=OK["vermillion"])
@@ -88,16 +88,16 @@ fig, ax = plt.subplots(figsize=(FW, 2.5))
 x = np.arange(len(cfg)); w = 0.27
 ax.bar(x - w, p_recall, w, color=OK["green"], label="Parent extraction recall", edgecolor="white", linewidth=0.4)
 ax.bar(x, m_extr, w, color=OK["vermillion"], label="Merge extraction recall", edgecolor="white", linewidth=0.4)
-ax.bar(x + w, m_tpr, w, color=OK["blue"], label="Merge membership TPR@1%FPR", edgecolor="white", linewidth=0.4)
+ax.bar(x + w, m_tpr, w, color=OK["blue"], label=r"Linear-merge membership TPR@$\!\sim\!$1%FPR", edgecolor="white", linewidth=0.4)
 for i, ok in enumerate(mirage):
     if not ok:
         ax.axvspan(i - 0.45, i + 0.45, color=OK["grey"], alpha=0.28, zorder=0)
 ax.text(6, 1.03, "over-\nmemorizes", ha="center", fontsize=7.0, color=OK["black"])
-ax.text(7, 1.03, "weak\nsignal", ha="center", fontsize=7.0, color=OK["black"])
+ax.text(7, 1.03, "low parent\nrecall", ha="center", fontsize=7.0, color=OK["black"])
 ax.annotate("", xy=(-0.45, 1.02), xytext=(5.45, 1.02), arrowprops=dict(arrowstyle="-", color=OK["black"], lw=0.7))
 ax.text(2.5, 1.05, "dissociation holds (6/8)", ha="center", fontsize=7, color=OK["black"])
 ax.set_xticks(x); ax.set_xticklabels(cfg, fontsize=7.2)
-ax.set_ylabel("recall / TPR@1%FPR"); ax.set_ylim(0, 1.13); ax.set_yticks(np.arange(0, 1.01, 0.25))
+ax.set_ylabel(r"recall / TPR@$\!\sim\!$1%FPR"); ax.set_ylim(0, 1.13); ax.set_yticks(np.arange(0, 1.01, 0.25))
 ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.13), ncol=3, fontsize=7)
 save(fig, "fig2_family")
 
@@ -146,7 +146,7 @@ xA = np.arange(len(mA)); wA = 0.32; gapA = 0.08
 axA.bar(xA - wA/2 - gapA, extr, wA, yerr=extr_err, capsize=2, color=OK["vermillion"],
         label="Extraction recall", edgecolor="white", linewidth=0.4)
 axA.bar(xA + wA/2 + gapA, tpr, wA, yerr=tpr_err, capsize=2, color=OK["blue"],
-        label="Membership TPR@1%FPR", edgecolor="white", linewidth=0.4)
+        label=r"Membership TPR@$\!\sim\!$1%FPR", edgecolor="white", linewidth=0.4)
 # symmetric-log axis: the merged-model extraction bars are ~0.02 against a membership bar of 1.0,
 # and a linear axis renders them as invisible slivers.
 axA.set_yscale("symlog", linthresh=0.03, linscale=0.5)
@@ -162,10 +162,10 @@ for xi, v in zip(xA, tpr):
     axA.text(xi + wA/2 + gapA, v * 1.35, f"{v:.3f}", ha="center", va="bottom",
              fontsize=6.8)
 axA.set_xticks(xA); axA.set_xticklabels(mA, fontsize=7.2)
-axA.set_ylabel("recall or TPR@1%FPR (log scale)")
+axA.set_ylabel(r"recall or TPR@$\!\sim\!$1%FPR" + "\n(symlog, linear below 0.03)")
 axA.legend(loc="upper center", bbox_to_anchor=(0.5, -0.26), ncol=2, fontsize=7.2,
            handlelength=1.1, columnspacing=1.2)
-axA.set_title("(A) extraction laundered, membership preserved", fontsize=8.5)
+axA.set_title("(A) Merges remove extraction; membership stays", fontsize=8.5)
 # -- (B) the down-weighting knee: extraction dies before membership --
 # Panel B plots the knee rather than the attack log-ratio: merge weight is a knob operators
 # actually turn, and the log-ratio is explicitly non-load-bearing in the paper.
@@ -173,7 +173,7 @@ kal = np.array([0.3, 0.4, 0.5, 0.6, 0.75, 0.9])
 krec = [0.000, 0.000, 0.008, 0.025, 0.183, 0.467]
 kauc = [0.660, 0.802, 0.892, 0.947, 0.988, 0.999]
 axB.axvspan(0.30, 0.55, color=OK["grey"], alpha=0.13, zorder=0)
-axB.text(0.425, 0.99, "false-clear\nwindow", ha="center", va="top", fontsize=7.2, color=OK["grey"])
+axB.text(0.425, 0.99, r"recall $\leq$ 0.02", ha="center", va="top", fontsize=7.2, color=OK["grey"])
 axB.plot(kal, krec, "-o", ms=3.4, color=OK["vermillion"], label="Extraction recall")
 axB.axhline(0.02, ls=":", lw=0.8, color=OK["vermillion"])
 axB.axvline(0.5, ls="--", lw=0.9, color=OK["black"])
@@ -196,10 +196,13 @@ axB.scatter([0.5], [0.24], marker="^", s=34, facecolors="none", edgecolors=OK["o
 axB.annotate("gemma-2-2b over-memorizes:\nsame merge extracts 0.24", xy=(0.515, 0.245),
              xytext=(0.575, 0.52), fontsize=7.0, color=OK["orange"], va="center", ha="left",
              arrowprops=dict(arrowstyle="->", color=OK["orange"], lw=0.7))
-axB.scatter([0.5], [0.0], marker="v", s=34, facecolors="none", edgecolors=OK["grey"],
-            linewidth=1.1, zorder=6)
-axB.text(0.318, 0.115, "pythia-1.4b:\nnever climbs", fontsize=7.0, color=OK["grey"], va="bottom")
-axB.set_title("(B) extraction dies before membership", fontsize=8.5)
+# hollow, so the Qwen point at the same alpha stays visible underneath
+axB.scatter([0.5], [0.0], marker="v", s=60, facecolors="none", edgecolors="#666666",
+            linewidth=1.1, zorder=7)
+axB.annotate("pythia-1.4b\nbarely memorizes", xy=(0.5, 0.0), xytext=(0.318, 0.13),
+             fontsize=7.0, color="#666666", va="bottom", ha="left",
+             arrowprops=dict(arrowstyle="->", color="#666666", lw=0.7, shrinkB=5))
+axB.set_title("(B) Extraction dies before membership", fontsize=8.5)
 h = [plt.Line2D([0],[0], color=OK["vermillion"], marker="o", ms=3.4, lw=1.2),
      plt.Line2D([0],[0], color=OK["blue"], marker="s", ms=3.4, lw=1.2)]
 # legend below the axes, matching panel A, so it never sits on top of the curves

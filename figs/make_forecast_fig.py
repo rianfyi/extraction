@@ -24,8 +24,8 @@ def load(path):
 
 
 cells = [  # label, path, color, marker  (mae computed)
-    ("Qwen2.5 real-doc (natural)", DATA / "forecast_docs.json", OK["blue"], "o"),
-    ("Llama-3.2 doc (new family)", DATA / "forecast_l32docs.json", OK["green"], "s"),
+    ("Qwen2.5 real documents (natural)", DATA / "forecast_docs.json", OK["blue"], "o"),
+    ("Llama-3.2 real documents (new family)", DATA / "forecast_l32docs.json", OK["green"], "s"),
     ("Llama-2/TOFU (development)", DATA / "forecast.json", OK["vermillion"], "^"),
     ("Qwen2.5 canary (random)", DATA / "forecast_qwen.json", OK["purple"], "D"),
 ]
@@ -35,11 +35,15 @@ fig, (axL, axR) = plt.subplots(1, 2, figsize=(6.9, 2.6))
 # (a) natural-document curves (first two cells) + TOFU development
 axL.axhline(1.0, ls=":", lw=0.8, color=OK["grey"])
 for lbl, (wa, a, f), col, mk in data[:3]:
-    axL.plot(wa, a, "-", color=col, lw=1.5, marker=mk, ms=3, label=f"{lbl.split(' (')[0]}: actual")
+    axL.plot(wa, a, "-", color=col, lw=1.5, marker=mk, ms=3, label=lbl.split(' (')[0])
     axL.plot(wa, f, "--", color=col, lw=1.3, dashes=(3, 2))
 axL.set_xlabel("audited-specialist weight $w_A$  (dilution $\\rightarrow$)")
 axL.set_ylabel("membership MIA AUC"); axL.set_xlim(1.02, 0.05); axL.set_ylim(0.5, 1.04)
-axL.legend(loc="lower left", handlelength=1.6); axL.set_title("(a) forecast (--) vs actual (solid)", fontsize=8.2)
+# line style carries forecast vs actual; colour carries the cell
+hL, lL = axL.get_legend_handles_labels()
+hL += [plt.Line2D([0], [0], color="#444444", lw=1.5), plt.Line2D([0], [0], color="#444444", lw=1.3, ls="--", dashes=(3, 2))]
+lL += ["actual", "forecast"]
+axL.legend(hL, lL, loc="lower left", handlelength=1.6); axL.set_title("(A) Forecast vs actual", fontsize=8.5)
 
 # (b) forecast-vs-actual scatter, all cells, y=x
 axR.plot([0.5, 1.0], [0.5, 1.0], ls=":", lw=0.9, color=OK["grey"])
@@ -50,7 +54,7 @@ for lbl, (wa, a, f), col, mk in data:
     allmae.append(np.mean(np.abs(f - a)))
 axR.set_xlabel("actual merged AUC"); axR.set_ylabel("forecast AUC (endpoint-only)")
 axR.set_xlim(0.5, 1.02); axR.set_ylim(0.5, 1.02)
-axR.legend(loc="upper left", handlelength=0.8); axR.set_title("(b) held-out cells + TOFU dev on $y{=}x$", fontsize=8.2)
+axR.legend(loc="upper left", handlelength=0.8); axR.set_title("(B) Held-out cells and TOFU development on $y{=}x$", fontsize=8.5)
 fig.tight_layout(w_pad=1.3)
 for e in ("pdf", "png"):
     fig.savefig(OUT / f"fig_forecast.{e}")
