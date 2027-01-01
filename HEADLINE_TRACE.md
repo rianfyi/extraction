@@ -69,6 +69,7 @@ At the recovered 14B full-fine-tune checkpoint, Linear has recall `0.0500`, AUC 
 |---|---|---|
 | Mechanism aggregate (171 cells, correlation, clustered CI) | Traced | Completed nine-checkpoint `tl_results` inputs plus the compact recomputation record support r=-0.92291585 and base-model-clustered percentile CI [-0.945946,-0.892789]. |
 | Teacher-forced/free-running agreement (97.4% / 4,608) | Traced | The same completed inputs support N=4,608 and agreement 0.9737413, with the full aggregate confusion matrix retained. |
+| Replication checks (base-model null, span effect, sampling cost, held-out PPL) | Traced | `replication_checks.py` recomputes them from `headline_trace_data/replication_span_scores.json`, the per-record scores of the retrained Qwen2.5-1.5B canary and three-seed document runs. |
 | MUSE outcomes and confidence intervals | Traced to current claims | Completed MUSE metrics, the saved VerbMem interval, and the sanitized deterministic uncertainty reconstruction support the reported point estimates and intervals. |
 | TOFU point outcomes | Traced to current claims | Completed 12-epoch 50/50 and separate dose-response metrics support the current point claims; no TOFU interval is claimed. |
 | Online LiRA and RMIA outcomes | Traced to released claims | Separate completed loss bundles reproduce the reported approximate LiRA and RMIA metrics under the same shadow-model protocol. |

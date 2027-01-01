@@ -36,6 +36,7 @@ retraining (Route 2).
 | Same-record discordance, equal-base macro † | 32.5% | `discordance.py` | `headline_trace_data/discordance_cells.json` |
 | Discordance pooled; realized FPR; LOBO † | 3,983/11,921 (33.4%); 1.06%; 0.297–0.353 | `discordance.py` | same as above |
 | Discordance on domain-matched (biomedical-source) cells only † | 35.8% macro, LOBO 0.322–0.383 | `domain_matched_discordance.py` | same as above |
+| Retrained Qwen2.5-1.5B replication: base-model null; span effect on discordance; sampling cost; held-out PPL | 8/640 and 0/68 flagged by the base; 0.745→0.766; 8% of documents under 1,000 samples; 11.7 base, 141 parent, 117–119 dense | `replication_checks.py` | `headline_trace_data/replication_span_scores.json` |
 | Mechanism flip/membership Pearson r + CI; extraction r † | −0.92 [−0.95,−0.89]; −0.50 | `recompute_mechanism_trace.py` | `headline_trace_data/mechanism_trace_20260724.json` |
 | Teacher-forced/free-running proxy † | 97.4%, N=4,608 (TP 2377 FP 74 FN 47 TN 2110) | `recompute_mechanism_trace.py` | same as above |
 | Mean-preserving null: ΔAUC + CI; win rate; weakest-token AUC † | +0.097 [+0.048,+0.143]; 84.7% of 157; 0.745 | `udf_primary.py` → `paired_null.py` | `headline_trace_data/mean_preserving_null.json` |
