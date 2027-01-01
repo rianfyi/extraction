@@ -177,7 +177,7 @@ axB.text(0.425, 0.99, r"recall $\leq$ 0.02", ha="center", va="top", fontsize=7.2
 axB.plot(kal, krec, "-o", ms=3.4, color=OK["vermillion"], label="Extraction recall")
 axB.axhline(0.02, ls=":", lw=0.8, color=OK["vermillion"])
 axB.axvline(0.5, ls="--", lw=0.9, color=OK["black"])
-axB.text(0.515, 0.66, "standard\n50/50 merge", ha="left", va="center", fontsize=7.2, color=OK["black"])
+axB.text(0.515, 0.66, "a 50/50 merge keeps\n$\\alpha$ = 0.5 of each parent", ha="left", va="center", fontsize=7.2, color=OK["black"])
 axB.set_xlabel("retained parent weight $\\alpha$  (base $+\\ \\alpha\\,\\tau_A$)")
 axB.set_ylabel("extraction recall", color=OK["vermillion"])
 axB.tick_params(axis="y", labelcolor=OK["vermillion"])

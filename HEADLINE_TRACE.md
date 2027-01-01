@@ -29,7 +29,6 @@ account details, or external links.
 | Qwen2.5-1.5B approximate-unlearning sweep | `headline_trace_data/unlearning_qwen25_15b_aggregate.json` | `unlearn.json` | `8e5219fd8a54d3f3f961ac5e4a7f3b978de9375e4a8fa145ae95b523e4230151` |
 | 14B and 32B checkpoint aggregates | `headline_trace_data/scale_14b_32b_aggregate.json` | `exp_14b/` and `exp_q3_32b/` MIA row artifacts | Compact aggregate `8e75690e9531a3f1605776b238b71f30fea817f35dd9bd02b9481a957e50eed7`; all ten direct source hashes are embedded. |
 | 72B checkpoint aggregate | `headline_trace_data/scale_72b_aggregate.json` | `exp_72b/mia_{lora_A,merge_linear,merge_ties}.json` | Compact aggregate `9d416d2d2ca5901257d1dafb7183f9ba11e9af748e542c7b0ba0ae298b8dc00d`; direct source hashes embedded. |
-| Controlled domain grid | `headline_trace_data/domain_grid_*.json` | `diag/sweep_*.json` | Eight compact copies preserve the source hashes; Qwen-Mongolian is `8c081a39eb43108774d644f570504f052cc011a4c6e937c54dc3211512cec234`. |
 | Public-model directional attenuation | `headline_trace_data/public_model_attenuation_summary.json` | `rwD/realworld_D.json` | `c383a57474b21107f17ae0d6f4d012a27c11baeb8dd1d0e08b74afe602fdbaad` |
 
 The selected controlled rows show the expected narrow claim: in the Qwen-1.5B

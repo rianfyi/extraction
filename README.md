@@ -42,7 +42,7 @@ retraining (Route 2).
 | Exposure-TPR spectrum (parent → merge) † | 0.98 → 0.69 | `exposure_score.py` | `headline_trace_data/audit_spectrum.json` |
 | Canary parent: recall / AUC / TPR | 0.558 / 0.999 / 0.992 | `mia_eval.py` → `analyze_mia.py` | `headline_trace_data/core_audit_rows.csv` |
 | Canary merges (Linear/DARE/TA/SLERP/TIES) | recall 0.000–0.017, AUC 0.93–0.95 | `mia_eval.py` → `analyze_mia.py` → `merge_audit.py` | same as above |
-| Real docs: parents → dense merges; DARE rerun | 0.86 → 0.020–0.021 (Linear pop. SD 0.005), AUC=TPR=1.0; DARE 0.0187 | `mia_eval.py` → `merge_audit.py` | same as above (`real-doc*` rows) |
+| Real docs: parents → dense merges; DARE rerun | 0.86 → 0.020–0.021, AUC=TPR=1.0; DARE 0.0187 | `mia_eval.py` → `merge_audit.py` | same as above (`real-doc*` rows) |
 | Half-vector control; equal-norm noise | 0.558→0.008, AUC 0.892; noise retains 0.55–0.56 | `scale_taskvec.py`, `perturb_eval.py`, `mia_eval.py` | `headline_trace_data/mechanism_controls_aggregate.json` |
 | Cover dilution → merge; span-matched MIA | parents 0.164/0.108 → 0.000; AUC 0.892, TPR 0.228 | `cdsweep.sh` (span scorer not recovered) | not in compact release |
 | INT4 quant; 95%-sparse task-vector prune † | 0.000/0.839/PPL 55.7; 0.000/0.844/PPL 31.4 | `quantize_prune_test2.py` | `headline_trace_data/compression_quantization_pruning_aggregate.json` |
@@ -54,8 +54,7 @@ retraining (Route 2).
 | TOFU 12-epoch; dose-response; mechanism run | 1.00→0.64, AUC 0.999; 0.83/1.0 … 0.51/0.92; 0.57 (w_A=0.9) → 0.05 (50/50), AUC 0.977 | TOFU scorers | `headline_trace_data/tofu_*.json` (5 files) |
 | Forecast panel: full-logit vs scalar vs predict-1 † | AUC-MAE 0.015 vs 0.041 vs 0.092; 6/6 wins | `fresh_panel_202607/reanalyze_release.py` | `forecast_panel_results/stage_b_predictions.json` + `actual/` |
 | TOFU development curve | AUC-MAE 0.014, ext-MAE 0.046 | `measure_forecast.py` | `headline_trace_data/tofu_development_curve.json` |
-| Domain grid (descriptive 7-of-8) | extended version, App. K.3 (Table 18, Fig. 13) | diagnostic sweeps | `headline_trace_data/domain_grid_*.json` (8 files) |
-| Public merge directional attenuation | continuation 12.2→3.6; loss reductions +1.58/+0.84 | `realworld_D.py` | `headline_trace_data/public_model_attenuation_summary.json` |
+| Public merge directional attenuation | continuation 12.2→3.6 tokens | `realworld_D.py` | `headline_trace_data/public_model_attenuation_summary.json` |
 
 A value counts as traced only to a completed source artifact or a shipped
 compact record (see `HEADLINE_TRACE.md`).
